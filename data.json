@@ -1,1748 +1,1757 @@
 {
-  "updated": "2026-12-02 16:55 UTC",
+  "updated": "2026-12-03 21:03 UTC",
   "mode": "live",
   "usdthb": null,
   "gauges": [
     {
       "t": "SPY",
       "n": "S&P 500",
-      "p": 739.37
+      "p": 739.27
     },
     {
       "t": "QQQ",
       "n": "Nasdaq-100",
-      "p": 666.39
+      "p": 672.16
     },
     {
       "t": "DIA",
       "n": "Dow 30",
-      "p": 513.04
+      "p": 511.75
     },
     {
       "t": "IWM",
       "n": "Russell 2000",
-      "p": 276.83
+      "p": 276.69
     }
   ],
   "stocks": [
     {
       "t": "AAPL",
       "s": "Information Technology",
-      "price": 351.3,
-      "day": 0.03,
-      "rsi": 52.5,
+      "price": 346.85,
+      "day": -1.17,
+      "rsi": 47.9,
       "trend": "golden",
       "macd": "bear",
       "news": null,
       "headlines": [
         {
-          "title": "What Warren Buffett knew that Jensen Huang still doesn't",
-          "link": "https://finance.yahoo.com/video/what-warren-buffett-knew-that-jensen-huang-still-doesnt-154819236.html"
+          "title": "Meta considers smartphone and 'constellation' of other AI devices",
+          "link": "https://finance.yahoo.com/technology/article/meta-considers-smartphone-and-constellation-of-other-ai-devices-185735414.html"
         },
         {
-          "title": "Warren Buffett dies at 96: What the greatest investor taught us",
-          "link": "https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html"
+          "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
+          "link": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html"
         }
       ]
     },
     {
       "t": "MSFT",
       "s": "Information Technology",
-      "price": 472.46,
-      "day": -0.63,
-      "rsi": 33.4,
+      "price": 467.11,
+      "day": -1.98,
+      "rsi": 31.9,
       "trend": "mixed",
       "macd": "bear",
       "news": null,
       "headlines": [
         {
-          "title": "What Warren Buffett knew that Jensen Huang still doesn't",
-          "link": "https://finance.yahoo.com/video/what-warren-buffett-knew-that-jensen-huang-still-doesnt-154819236.html"
+          "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
+          "link": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html"
         },
         {
-          "title": "Warren Buffett dies at 96: What the greatest investor taught us",
-          "link": "https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html"
+          "title": "Snowflake stock soars on solid Q3 revenue, expanded Microsoft deal",
+          "link": "https://finance.yahoo.com/markets/article/snowflake-stock-soars-on-solid-q3-revenue-expanded-microsoft-deal-220011428.html"
         }
       ]
     },
     {
       "t": "NVDA",
       "s": "Information Technology",
-      "price": 151.78,
-      "day": -3.12,
-      "rsi": 39.7,
+      "price": 150.57,
+      "day": -0.76,
+      "rsi": 39.3,
       "trend": "death",
       "macd": "bull",
       "news": null,
       "headlines": [
         {
-          "title": "Why Amazon could be a bigger threat to Nvidia than AMD or Google",
-          "link": "https://finance.yahoo.com/video/why-amazon-could-bigger-threat-163000924.html"
+          "title": "Nvidia hearing: The most striking things we heard in Jensen Huang's congressional testimony today",
+          "link": "https://finance.yahoo.com/technology/ai/article/nvidia-hearing-the-most-striking-things-we-heard-in-jensen-huangs-congressional-testimony-today-205344790.html"
         },
         {
-          "title": "Amazon, Nvidia, and OpenAI can't stay out of each other's business: Chart",
-          "link": "https://finance.yahoo.com/technology/article/amazon-nvidia-and-openai-cant-stay-out-of-each-others-business-chart-160627907.html"
+          "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
+          "link": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html"
         }
       ]
     },
     {
       "t": "AVGO",
       "s": "Information Technology",
-      "price": 339.42,
-      "day": -0.72,
-      "rsi": 53.0,
+      "price": 344.08,
+      "day": 1.09,
+      "rsi": 54.4,
       "trend": "mixed",
       "macd": "bull",
       "news": null,
       "headlines": [
         {
-          "title": "Arista Networks Just Gained 16% in a Week: Take Profits, or Buy More?",
-          "link": "https://www.tikr.com/blog/arista-networks-just-gained-16-in-a-week-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261202-m7g2rq49"
+          "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
+          "link": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html"
         },
         {
-          "title": "Broadcom Soars 14% in a Week as Morgan Stanley Picks It Over Nvidia. Bernstein\u2019s Rasgon: \u201cAt Least Broadcom Is Cheap\u201d",
-          "link": "https://www.tikr.com/blog/broadcom-soars-14-in-a-week-as-morgan-stanley-picks-it-over-nvidia-bernsteins-rasgon-at-least-broadcom-is-cheap?ref=yahoofinance&tlnk=yf-261202-475565f7"
+          "title": "Taiwan Semiconductor Is Up 24% This Year. Can TSM Stock Hit Wall Street\u2019s $590 Target by 2028?",
+          "link": "https://247wallst.com/investing/2026/12/03/taiwan-semiconductor-is-up-24-this-year-can-tsm-stock-hit-wall-streets-590-target-by-2028/"
         }
       ]
     },
     {
       "t": "ORCL",
       "s": "Information Technology",
-      "price": 106.98,
-      "day": -2.06,
-      "rsi": 41.1,
+      "price": 107.68,
+      "day": 0.46,
+      "rsi": 41.8,
       "trend": "death",
       "macd": "flat",
       "news": null,
       "headlines": [
         {
-          "title": "Bloom Energy Just Gained 43% in a Week. Is SpaceX\u2019s 4.3GW Plan Really That Good?",
-          "link": "https://www.tikr.com/blog/bloom-energy-just-gained-47-in-a-week-is-spacexs-4-3gw-plan-really-that-good?ref=yahoofinance&tlnk=yf-261202-6r7cw263"
+          "title": "Snowflake Admits It: \u201cAI Margins Are Lower.\u201d The Microsoft Contract Is Great News, But It Can\u2019t Save Snowflake From a Less-Profitable Future",
+          "link": "https://www.tikr.com/blog/snowflake-admits-it-ai-margins-are-lower-the-microsoft-contract-is-great-news-but-it-cant-save-snowflake-from-a-less-profitable-future?ref=yahoofinance&tlnk=yf-261203-jh3gpr3q"
         },
         {
-          "title": "Amazon Is Selling Its First Convertible Bonds Since the Dot-Com Era",
-          "link": "https://247wallst.com/investing/2026/12/02/amazon-is-selling-its-first-convertible-bonds-since-the-dot-com-era/"
+          "title": "Cloudflare CEO\u2019s Ominous Cryptography Tweet Nukes Bitcoin",
+          "link": "https://app.moby.co/home/news/news-cloudflare-ceos-ominous-cryptography-tweet-nukes-bitcoin?utm_source=yahoo_finance&utm_medium=rss"
         }
       ]
     },
     {
       "t": "CRM",
       "s": "Information Technology",
-      "price": 192.88,
-      "day": -0.83,
-      "rsi": 36.6,
+      "price": 183.14,
+      "day": -4.8,
+      "rsi": 31.0,
       "trend": "below_both",
-      "macd": "bull",
+      "macd": "flat",
       "news": null,
       "headlines": [
         {
-          "title": "What Warren Buffett knew that Jensen Huang still doesn't",
-          "link": "https://finance.yahoo.com/video/what-warren-buffett-knew-that-jensen-huang-still-doesnt-154819236.html"
+          "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
+          "link": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html"
         },
         {
-          "title": "CRM Stock: 3 Big Reasons Salesforce Could Be Ready for Its Next Bull Run",
-          "link": "https://247wallst.com/investing/2026/12/02/crm-stock-3-big-reasons-salesforce-could-be-ready-for-its-next-bull-run/"
+          "title": "While Salesforce plummets, Snowflake is 'clearly benefiting' from AI: Q3 earnings",
+          "link": "https://finance.yahoo.com/video/while-salesforce-plummets-snowflake-is-clearly-benefiting-from-ai-q3-earnings-151106888.html"
         }
       ]
     },
     {
       "t": "AMD",
       "s": "Information Technology",
-      "price": 458.82,
-      "day": -1.05,
-      "rsi": 46.1,
+      "price": 490.43,
+      "day": 7.14,
+      "rsi": 50.7,
       "trend": "mixed",
-      "macd": "bear",
+      "macd": "bull",
       "news": null,
       "headlines": [
         {
-          "title": "What Warren Buffett knew that Jensen Huang still doesn't",
-          "link": "https://finance.yahoo.com/video/what-warren-buffett-knew-that-jensen-huang-still-doesnt-154819236.html"
+          "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
+          "link": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html"
         },
         {
-          "title": "Why Amazon could be a bigger threat to Nvidia than AMD or Google",
-          "link": "https://finance.yahoo.com/video/why-amazon-could-bigger-threat-163000924.html"
+          "title": "Wall Street mixed after senators grill Nvidia CEO",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-fall-investors-111841181.html"
         }
       ]
     },
     {
       "t": "ADBE",
       "s": "Information Technology",
-      "price": 221.6,
-      "day": -0.69,
-      "rsi": 38.2,
+      "price": 217.81,
+      "day": -2.24,
+      "rsi": 35.7,
       "trend": "death",
       "macd": "bear",
       "news": null,
       "headlines": [
         {
-          "title": "What Are Adobe Stock Bears Missing?",
-          "link": "https://www.trefis.com/stock/adbe/articles/630563/what-are-adobe-stock-bears-missing/2026-12-02"
+          "title": "How Far Could Adobe Stock Move By December 2027?",
+          "link": "https://www.trefis.com/stock/adbe/articles/630941/how-far-could-adobe-stock-move-by-december-2027/2026-12-03"
         },
         {
-          "title": "Adobe Holders Have Mostly Lost On Report Days",
-          "link": "https://www.trefis.com/stock/adbe/articles/630383/adobe-holders-have-mostly-lost-on-report-days/2026-12-02"
+          "title": "Adobe Needs to Show Product Adoption Can Drive Revenue Acceleration, Oppenheimer Says",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/adobe-needs-show-product-adoption-182235774.html"
         }
       ]
     },
     {
       "t": "CSCO",
       "s": "Information Technology",
-      "price": 101.57,
-      "day": -0.11,
-      "rsi": 52.9,
-      "trend": "below_both",
+      "price": 109.06,
+      "day": 7.51,
+      "rsi": 62.1,
+      "trend": "golden",
       "macd": "bull",
       "news": null,
       "headlines": [
         {
-          "title": "Thales\u00a0Alenia Space, Cisco announce orbit AI partnership",
-          "link": "https://finance.yahoo.com/technology/ai/articles/thales-alenia-space-cisco-announce-063313188.html"
+          "title": "A Few Tech Stocks Are Winning in the Encryption Warning Aftermath",
+          "link": "https://www.barrons.com/livecoverage/stock-market-news-today-120326/card/a-few-tech-stocks-are-winning-in-the-encryption-warning-aftermath-AbzpIqX4kAOCX1Jn8rNV?siteid=yhoof2&yptr=yahoo"
         },
         {
-          "title": "Cisco Systems Sees AI Fueling Optics Growth as Hyperscaler Demand Ramps Up",
-          "link": "https://www.marketbeat.com/instant-alerts/event-cisco-systems-sees-ai-fueling-optics-growth-as-hyperscaler-demand-ramps-up-2026-12-01/?utm_source=yahoofinance&utm_medium=yahoofinance"
+          "title": "Bitcoin Dives, Cybersecurity Stocks Jump As AI Sparks Rush To Encryption Upgrades",
+          "link": "https://www.investors.com/news/technology/bitcoin-dives-cryptocurrency-stocks-tech-giants-government-post-quantum-encryption-artificial-intelligence/?src=A00220&yptr=yahoo"
         }
       ]
     },
     {
       "t": "ACN",
       "s": "Information Technology",
-      "price": 232.37,
-      "day": 2.07,
-      "rsi": 47.7,
+      "price": 249.59,
+      "day": 6.01,
+      "rsi": 57.4,
       "trend": "golden",
       "macd": "bear",
       "news": null,
       "headlines": [
         {
-          "title": "Accenture (ACN) Shares Surge Nearly 50% in Q3 as Growing AI Services Counter \u201cAI Victim\u201d Narrative",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/accenture-acn-shares-surge-nearly-153937105.html"
+          "title": "Is Accenture A Bargain Or Cheap For A Reason?",
+          "link": "https://www.trefis.com/stock/acn/articles/630884/is-accenture-a-bargain-or-cheap-for-a-reason/2026-12-03"
         },
         {
-          "title": "Is Cheap Accenture Stock A Real Bargain?",
-          "link": "https://www.trefis.com/stock/acn/articles/630459/is-cheap-accenture-stock-a-real-bargain/2026-12-02"
+          "title": "Volkswagen, Accenture form AI-focused engineering joint venture",
+          "link": "https://www.wardsauto.com/news/volkswagen-accenture-form-ai-focused-engineering-joint-venture/876146/"
         }
       ]
     },
     {
       "t": "QCOM",
       "s": "Information Technology",
-      "price": 168.41,
-      "day": -1.32,
-      "rsi": 48.9,
+      "price": 169.03,
+      "day": 1.46,
+      "rsi": 49.5,
       "trend": "below_both",
       "macd": "bull",
       "news": null,
       "headlines": [
         {
-          "title": "What Would It Take For Qualcomm Stock To Move Higher?",
-          "link": "https://www.trefis.com/stock/qcom/articles/630521/what-would-it-take-for-qualcomm-stock-to-move-higher-2/2026-12-02"
+          "title": "Is Qualcomm's Next Big Thing Already Shipping?",
+          "link": "https://www.trefis.com/stock/qcom/articles/630947/is-qualcomm-s-next-big-thing-already-shipping/2026-12-03"
         },
         {
-          "title": "Arm\u2019s Server Market Share Could Top 60%. Here\u2019s What That Means for Investors",
-          "link": "https://247wallst.com/investing/2026/12/02/arms-server-market-share-could-top-60-heres-what-that-means-for-investors/"
+          "title": "George Soros and 4 Other Big Funds Sold Digital Realty Trust Last Quarter, While 6 Bought. Who\u2019s Right?",
+          "link": "https://www.tikr.com/blog/george-soros-and-4-other-big-funds-sold-digital-realty-trust-last-quarter-while-6-bought-whos-right?ref=yahoofinance&tlnk=yf-261203-7j34p77c"
         }
       ]
     },
     {
       "t": "TXN",
       "s": "Information Technology",
-      "price": 287.39,
-      "day": -2.58,
-      "rsi": 49.9,
-      "trend": "mixed",
-      "macd": "bear",
+      "price": 294.63,
+      "day": 3.43,
+      "rsi": 52.5,
+      "trend": "golden",
+      "macd": "flat",
       "news": null,
       "headlines": [
         {
-          "title": "What Could Texas Instruments Stock Be Worth In Three Years?",
-          "link": "https://www.trefis.com/stock/txn/articles/630422/what-could-texas-instruments-stock-be-worth-in-three-years-2/2026-12-02"
+          "title": "Where Did Intel Fall Behind Texas Instruments?",
+          "link": "https://www.trefis.com/stock/intc/articles/631012/where-did-intel-fall-behind-texas-instruments/2026-12-03"
         },
         {
-          "title": "Is It Worth Investing in Texas Instruments (TXN) Based on Wall Street's Bullish Views?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/worth-investing-texas-instruments-txn-133003106.html"
+          "title": "Micron upgraded, Instacart downgraded: Wall Street's top analyst calls",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/micron-upgraded-instacart-downgraded-wall-143705030.html"
         }
       ]
     },
     {
       "t": "IBM",
       "s": "Information Technology",
-      "price": 249.89,
-      "day": 1.36,
-      "rsi": 59.1,
+      "price": 274.86,
+      "day": 8.79,
+      "rsi": 72.7,
       "trend": "above_both",
       "macd": "bull",
       "news": null,
       "headlines": [
         {
-          "title": "Your Next Raise Might Be Decided by AI. Here\u2019s Why Most Employees Are OK With That.",
-          "link": "https://www.entrepreneur.com/business-news/your-next-raise-might-be-decided-by-ai-heres-why-most-employees-are-ok-with-that"
+          "title": "\u26a1Flash Heard: Encryption Worries Drive a Rally for Defenders",
+          "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026/card/-flash-heard-encryption-worries-drive-a-rally-for-defenders-DHDXcjIkbtDxzBpRAHKh?siteid=yhoof2&yptr=yahoo"
         },
         {
-          "title": "What Could Lift IBM Stock?",
-          "link": "https://www.trefis.com/stock/ibm/articles/630426/what-could-lift-ibm-stock-2/2026-12-02"
+          "title": "A Few Tech Stocks Are Winning in the Encryption Warning Aftermath",
+          "link": "https://www.barrons.com/livecoverage/stock-market-news-today-120326/card/a-few-tech-stocks-are-winning-in-the-encryption-warning-aftermath-AbzpIqX4kAOCX1Jn8rNV?siteid=yhoof2&yptr=yahoo"
         }
       ]
     },
     {
       "t": "NOW",
       "s": "Information Technology",
-      "price": 89.89,
-      "day": -0.76,
-      "rsi": 29.7,
+      "price": 87.74,
+      "day": -2.55,
+      "rsi": 27.9,
       "trend": "below_both",
       "macd": "bull",
       "news": null,
       "headlines": [
         {
-          "title": "ServiceNow, Inc. (NOW) is Attracting Investor Attention: Here is What You Should Know",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/servicenow-inc-now-attracting-investor-130003264.html"
+          "title": "ServiceNow Sinks 5% as Salesforce\u2019s Weak Forecast Hits Software: Baird Says It \u201cWill Reignite Growth Fears\u201d",
+          "link": "https://www.tikr.com/blog/servicenow-sinks-5-as-salesforces-weak-forecast-hits-software-baird-says-it-will-reignite-growth-fears?ref=yahoofinance&tlnk=yf-261203-xjr84f47"
         },
         {
-          "title": "ServiceNow expands AWS partnership for AI agent governance",
-          "link": "https://www.verdict.co.uk/servicenow-expands-aws-partnership/"
+          "title": "Figma vs. ServiceNow: Which Tech Stock Is a Better Buy for 2027?",
+          "link": "https://www.fool.com/coverage/better-buy/2026/12/03/figma-vs-servicenow-which-tech-stock-is-a-better-buy-for-2027/"
         }
       ]
     },
     {
       "t": "INTU",
       "s": "Information Technology",
-      "price": null,
-      "day": null,
-      "rsi": 50,
-      "trend": "mixed",
-      "macd": "flat",
+      "price": 272.51,
+      "day": -1.45,
+      "rsi": 32.5,
+      "trend": "death",
+      "macd": "bear",
       "news": null,
-      "headlines": []
+      "headlines": [
+        {
+          "title": "Intuit (INTU) Expands To More Than 650 Tax Expert Locations Nationwide",
+          "link": "https://finance.yahoo.com/technology/ai/articles/intuit-intu-expands-more-650-201419581.html"
+        },
+        {
+          "title": "12 Big Funds Bought Intuit Last Quarter, While 7 Sold. Who\u2019s Right?",
+          "link": "https://www.tikr.com/blog/12-big-funds-bought-intuit-last-quarter-while-7-sold-whos-right?ref=yahoofinance&tlnk=yf-261203-29jxw9mq"
+        }
+      ]
     },
     {
       "t": "AMAT",
       "s": "Information Technology",
-      "price": 333.77,
-      "day": -3.41,
-      "rsi": 43.6,
+      "price": 344.08,
+      "day": 3.88,
+      "rsi": 46.4,
       "trend": "death",
       "macd": "bull",
       "news": null,
       "headlines": [
         {
-          "title": "Intel Sinks 5% as Chip Stocks Retreat on Nvidia\u2019s China Probe Headlines",
-          "link": "https://www.tikr.com/blog/intel-sinks-5-as-chip-stocks-retreat-on-nvidias-china-probe-headlines?ref=yahoofinance&tlnk=yf-261202-rf5gm5cv"
+          "title": "Chip Equipment Stocks Just Got a Big 2027 Forecast From Applied Materials",
+          "link": "https://247wallst.com/investing/2026/12/03/chip-equipment-stocks-just-got-a-big-2027-forecast-from-applied-materials/"
         },
         {
-          "title": "AMAT Surges 30% in a Year: Time to Buy, Sell or Hold the Stock?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/amat-surges-30-time-buy-144000305.html"
+          "title": "Lam Research Soars 6% on Bullish Goldman Outlook: Analyst Calls Chip Equipment \u201cthe Key Segment\u201d",
+          "link": "https://www.tikr.com/blog/lam-research-soars-6-on-bullish-goldman-outlook-analyst-calls-chip-equipment-the-key-segment?ref=yahoofinance&tlnk=yf-261203-pjgv9834"
         }
       ]
     },
     {
       "t": "MU",
       "s": "Information Technology",
-      "price": 729.18,
-      "day": -0.33,
-      "rsi": 47.9,
+      "price": 761.1,
+      "day": 5.78,
+      "rsi": 50.8,
       "trend": "below_both",
       "macd": "bull",
       "news": null,
       "headlines": [
         {
-          "title": "What Warren Buffett knew that Jensen Huang still doesn't",
-          "link": "https://finance.yahoo.com/video/what-warren-buffett-knew-that-jensen-huang-still-doesnt-154819236.html"
+          "title": "Jim Cramer Picks Micron Over SK Hynix as Both Rise 5%; SanDisk Surges 11%",
+          "link": "https://247wallst.com/investing/2026/12/03/jim-cramer-picks-micron-over-sk-hynix-as-both-rise-5-sandisk-surges-11/"
         },
         {
-          "title": "Not Anthropic. Not SpaceX. The Real Winners of the Artificial Intelligence (AI) IPO Wave Are These 3 Stocks.",
-          "link": "https://www.fool.com/investing/2026/12/02/not-anthropic-not-spacex-the-real-winners-of-the-artificial-intelligence-ai-ipo-wave-are-these-3-stocks/"
+          "title": "Wall Street mixed after senators grill Nvidia CEO",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-fall-investors-111841181.html"
         }
       ]
     },
     {
       "t": "INTC",
       "s": "Information Technology",
-      "price": 60.12,
-      "day": -3.87,
-      "rsi": 43.9,
+      "price": 63.06,
+      "day": 4.23,
+      "rsi": 47.4,
       "trend": "death",
       "macd": "bull",
       "news": null,
       "headlines": [
         {
-          "title": "Tesla discusses having Intel make its AI chips if SpaceX venture falls behind, report says",
-          "link": "https://finance.yahoo.com/technology/article/tesla-discusses-having-intel-make-its-ai-chips-if-spacex-venture-falls-behind-report-says-155338615.html"
+          "title": "Intel (INTC) Stock May Trade At A Discount After Foundry Backup Talks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-stock-may-trade-201405793.html"
         },
         {
-          "title": "Scott Galloway: \u201cNvidia Has Been Nationalized.\u201d Trump\u2019s Team Now Weighs a Stake, and Intel Shows What Comes Next",
-          "link": "https://www.tikr.com/blog/scott-galloway-nvidia-has-been-nationalized-trumps-team-now-weighs-a-stake-and-intel-shows-what-comes-next?ref=yahoofinance&tlnk=yf-261202-9r37qwv8"
+          "title": "George Soros and 4 Other Big Funds Sold Digital Realty Trust Last Quarter, While 6 Bought. Who\u2019s Right?",
+          "link": "https://www.tikr.com/blog/george-soros-and-4-other-big-funds-sold-digital-realty-trust-last-quarter-while-6-bought-whos-right?ref=yahoofinance&tlnk=yf-261203-7j34p77c"
         }
       ]
     },
     {
       "t": "GOOGL",
       "s": "Communication Services",
-      "price": 293.39,
-      "day": -2.2,
-      "rsi": 49.9,
+      "price": 291.71,
+      "day": 0.03,
+      "rsi": 49.0,
       "trend": "death",
       "macd": "bull",
       "news": null,
       "headlines": [
         {
-          "title": "How Google went from an AI slump to number two",
-          "link": "https://finance.yahoo.com/video/google-went-ai-slump-number-120000112.html"
+          "title": "What Will Greg Abel Do With Berkshire Hathaway's $377.4 Billion Cash Pile After Warren Buffett?",
+          "link": "https://www.fool.com/investing/2026/12/03/what-will-greg-abel-do-with-berkshire-hathaway-s-usd377-4-billion-cash-pile-after-warren-buffett/"
         },
         {
-          "title": "Why Amazon could be a bigger threat to Nvidia than AMD or Google",
-          "link": "https://finance.yahoo.com/video/why-amazon-could-bigger-threat-163000924.html"
+          "title": "Why Is Alphabet (GOOGL) Spending $17 Billion On A Georgia Data Center?",
+          "link": "https://finance.yahoo.com/technology/articles/why-alphabet-googl-spending-17-201439570.html"
         }
       ]
     },
     {
       "t": "META",
       "s": "Communication Services",
-      "price": 646.14,
-      "day": -0.28,
-      "rsi": 54.2,
+      "price": 627.51,
+      "day": -2.91,
+      "rsi": 49.2,
       "trend": "mixed",
       "macd": "bull",
       "news": null,
       "headlines": [
         {
-          "title": "Warren Buffett dies at 96: What the greatest investor taught us",
-          "link": "https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html"
+          "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
+          "link": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html"
         },
         {
-          "title": "Thermo Fisher Scientific (TMO) Rebounds as Organic Revenue Growth Improves",
-          "link": "https://finance.yahoo.com/healthcare/articles/thermo-fisher-scientific-tmo-rebounds-161237647.html"
+          "title": "Meta considers smartphone and 'constellation' of other AI devices",
+          "link": "https://finance.yahoo.com/technology/article/meta-considers-smartphone-and-constellation-of-other-ai-devices-185735414.html"
         }
       ]
     },
     {
       "t": "NFLX",
       "s": "Communication Services",
-      "price": 60.34,
-      "day": -1.11,
-      "rsi": 43.0,
+      "price": 59.78,
+      "day": -0.7,
+      "rsi": 41.4,
       "trend": "death",
       "macd": "bull",
       "news": null,
       "headlines": [
         {
-          "title": "1 Spectacular Growth Stock to Buy Hand Over Fist Heading Into 2027",
-          "link": "https://www.fool.com/investing/2026/12/02/1-spectacular-growth-stock-buy-hand-over-fist-heading-2027/"
+          "title": "Market Sell-Off: 2 Consumer Tech Giants Trading Below 20 Times Forward Earnings",
+          "link": "https://www.fool.com/investing/2026/12/03/market-sell-off-2-consumer-tech-giants-trading-below-20-times-forward-earnings/"
         },
         {
-          "title": "Is Netflix Stock Ready For Single-Digit Growth?",
-          "link": "https://www.trefis.com/stock/nflx/articles/630547/is-netflix-stock-ready-for-single-digit-growth/2026-12-02"
+          "title": "Netflix Has Crashed Before. Here\u2019s What Buyers Got After the 2022 Collapse.",
+          "link": "https://247wallst.com/investing/2026/12/03/netflix-has-crashed-before-heres-what-buyers-got-after-the-2022-collapse/"
         }
       ]
     },
     {
       "t": "DIS",
       "s": "Communication Services",
-      "price": 130.24,
-      "day": -0.56,
-      "rsi": 72.8,
+      "price": 129.93,
+      "day": -1.08,
+      "rsi": 70.9,
       "trend": "golden",
       "macd": "bull",
       "news": null,
       "headlines": [
         {
-          "title": "Disney Climbs 15.2% Year to Date: Should You Hold the Stock Now?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/disney-climbs-15-2-date-150100465.html"
+          "title": "Disney Stock Just Hit a Four-Year High. Is It Time to Buy?",
+          "link": "https://www.fool.com/investing/2026/12/03/disney-stock-just-hit-a-four-year-high-is-it-time-to-buy/"
         },
         {
-          "title": "Disney Is Up 16% in a Month and Just Hit a New High. Is There Room to Run?",
-          "link": "https://www.tikr.com/blog/disney-is-up-16-in-a-month-and-just-hit-a-new-high-is-there-room-to-run?ref=yahoofinance&tlnk=yf-261202-2gx8xc7r"
+          "title": "Prediction: Disney Will Beat the Nasdaq, S&P 500, and Dow for the First Time Since 2018",
+          "link": "https://www.fool.com/investing/2026/12/03/prediction-disney-will-beat-the-nasdaq-s-and-p-500-and-dow-for-the-first-time-since-2018/"
         }
       ]
     },
     {
       "t": "TMUS",
       "s": "Communication Services",
-      "price": 171.92,
-      "day": 0.95,
-      "rsi": 62.3,
+      "price": 168.72,
+      "day": -2.82,
+      "rsi": 55.4,
       "trend": "mixed",
       "macd": "bull",
       "news": null,
       "headlines": [
         {
-          "title": "Are You Overpaying For Charter Stock Versus Its Rivals?",
-          "link": "https://www.trefis.com/stock/chtr/articles/630479/are-you-overpaying-for-charter-stock-versus-its-rivals/2026-12-02"
+          "title": "AT&T challenges Elon Musk's ambitious $8 billion deal",
+          "link": "https://finance.yahoo.com/technology/articles/t-challenges-elon-musks-ambitious-151432277.html"
         },
         {
-          "title": "Elon Musk's ambitious Starlink expansion hits a new roadblock",
-          "link": "https://finance.yahoo.com/technology/articles/elon-musks-ambitious-starlink-expansion-122343941.html"
+          "title": "Sell T-Mobile Stock, Says Wells Fargo. Yes, It\u2019s SpaceX\u2019s Starlink.",
+          "link": "https://www.barrons.com/articles/t-mobile-stock-spacex-starlink-9daaa299?siteid=yhoof2&yptr=yahoo"
         }
       ]
     },
     {
       "t": "VZ",
       "s": "Communication Services",
-      "price": 47.54,
-      "day": 1.59,
-      "rsi": 61.0,
+      "price": 47.42,
+      "day": -0.84,
+      "rsi": 58.8,
       "trend": "above_both",
       "macd": "bull",
       "news": null,
       "headlines": [
         {
-          "title": "Want Super-Safe Dividend Income? These 4 Communication Services Stocks Have Cash Flow to Spare",
-          "link": "https://247wallst.com/investing/2026/12/02/want-super-safe-dividend-income-these-4-communication-services-stocks-have-cash-flow-to-spare/"
+          "title": "At a 6.5% Yield, Every $1,000 a Month in Income Takes About $185,000 Invested. Here\u2019s the Portfolio Behind That Number",
+          "link": "https://247wallst.com/personal-finance/2026/12/03/at-a-6-5-yield-every-1000-a-month-in-income-takes-about-185000-invested-heres-the-portfolio-behind-that-number/"
         },
         {
-          "title": "Why Is Everyone Ignoring Verizon's $18 Billion Cash Stream?",
-          "link": "https://www.trefis.com/stock/vz/articles/630460/why-is-everyone-ignoring-verizon-s-18-billion-cash-stream/2026-12-02"
+          "title": "Want $3,000 in Reliable Passive Income? Invest $15,000 in Each of These 4 Dividend Stocks",
+          "link": "https://247wallst.com/investing/2026/12/03/want-3000-in-reliable-passive-income-invest-15000-in-each-of-these-4-dividend-stocks/"
         }
       ]
     },
     {
       "t": "T",
       "s": "Communication Services",
-      "price": 23.12,
-      "day": 1.56,
-      "rsi": 58.7,
+      "price": 22.88,
+      "day": -0.76,
+      "rsi": 55.0,
       "trend": "mixed",
       "macd": "bull",
       "news": null,
       "headlines": [
         {
-          "title": "Want Super-Safe Dividend Income? These 4 Communication Services Stocks Have Cash Flow to Spare",
-          "link": "https://247wallst.com/investing/2026/12/02/want-super-safe-dividend-income-these-4-communication-services-stocks-have-cash-flow-to-spare/"
+          "title": "AT&T challenges Elon Musk's ambitious $8 billion deal",
+          "link": "https://finance.yahoo.com/technology/articles/t-challenges-elon-musks-ambitious-151432277.html"
         },
         {
-          "title": "Should You Buy AT&T Stock For Its Cash?",
-          "link": "https://www.trefis.com/stock/t/articles/630458/should-you-buy-at-t-stock-for-its-cash/2026-12-02"
+          "title": "Why Is AT&T Stock's Cash Yield So High?",
+          "link": "https://www.trefis.com/stock/t/articles/630866/why-is-at-t-stock-s-cash-yield-so-high/2026-12-03"
         }
       ]
     },
     {
       "t": "CMCSA",
       "s": "Communication Services",
-      "price": 25.5,
-      "day": 0.59,
-      "rsi": 60.2,
-      "trend": "above_both",
+      "price": 24.91,
+      "day": -1.5,
+      "rsi": 53.4,
+      "trend": "mixed",
       "macd": "bear",
       "news": null,
       "headlines": [
         {
-          "title": "Want Super-Safe Dividend Income? These 4 Communication Services Stocks Have Cash Flow to Spare",
-          "link": "https://247wallst.com/investing/2026/12/02/want-super-safe-dividend-income-these-4-communication-services-stocks-have-cash-flow-to-spare/"
+          "title": "Trump Says Legislation to Bring Back Film Production Is \u201cMoving Along Quickly.\u201d Netflix Just Bought an LA Lot",
+          "link": "https://www.tikr.com/blog/netflix-radford-studio-center-trump-film-production-legislation?ref=yahoofinance&tlnk=yf-261203-vcwjm44x"
         },
         {
-          "title": "Are You Overpaying For Charter Stock Versus Its Rivals?",
-          "link": "https://www.trefis.com/stock/chtr/articles/630479/are-you-overpaying-for-charter-stock-versus-its-rivals/2026-12-02"
+          "title": "Disney Is Now \u201cJust 10% Away\u201d From Netflix\u2019s Market Cap as Streaming Profit Nearly Doubles",
+          "link": "https://www.tikr.com/blog/disney-is-now-just-10-away-from-netflixs-market-cap-as-streaming-profit-nearly-doubles?ref=yahoofinance&tlnk=yf-261203-r4m45mrx"
         }
       ]
     },
     {
       "t": "AMZN",
       "s": "Consumer Discretionary",
-      "price": 263.05,
-      "day": 0.22,
-      "rsi": 54.1,
+      "price": 258.78,
+      "day": -1.41,
+      "rsi": 51.0,
       "trend": "golden",
       "macd": "flat",
       "news": null,
       "headlines": [
         {
-          "title": "Amazon AWS CEO Matt Garman says the AI crunch is getting worse: 'Far more demand' than supply",
-          "link": "https://finance.yahoo.com/technology/article/amazon-aws-ceo-matt-garman-says-the-ai-crunch-is-getting-worse-far-more-demand-than-supply-165215380.html"
+          "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
+          "link": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html"
         },
         {
-          "title": "Why Amazon could be a bigger threat to Nvidia than AMD or Google",
-          "link": "https://finance.yahoo.com/video/why-amazon-could-bigger-threat-163000924.html"
+          "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
+          "link": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html"
         }
       ]
     },
     {
       "t": "TSLA",
       "s": "Consumer Discretionary",
-      "price": 423.06,
-      "day": -0.33,
-      "rsi": 62.1,
-      "trend": "above_both",
+      "price": 424.76,
+      "day": 0.04,
+      "rsi": 62.7,
+      "trend": "golden",
       "macd": "bull",
       "news": null,
       "headlines": [
         {
-          "title": "Tesla discusses having Intel make its AI chips if SpaceX venture falls behind, report says",
-          "link": "https://finance.yahoo.com/technology/article/tesla-discusses-having-intel-make-its-ai-chips-if-spacex-venture-falls-behind-report-says-155338615.html"
+          "title": "Tesla and SpaceX could merge by Christmas: Report",
+          "link": "https://finance.yahoo.com/technology/article/tesla-and-spacex-could-merge-by-christmas-report-163813606.html"
         },
         {
-          "title": "My first Tesla Cybercab ride was nearly flawless \u2014 even when an accident blocked the road",
-          "link": "https://finance.yahoo.com/markets/stocks/article/my-first-tesla-cybercab-ride-was-nearly-flawless--even-when-an-accident-blocked-the-road-131308828.html"
+          "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
+          "link": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html"
         }
       ]
     },
     {
       "t": "HD",
       "s": "Consumer Discretionary",
-      "price": 357.33,
-      "day": 0.58,
-      "rsi": 63.2,
+      "price": 354.72,
+      "day": -0.45,
+      "rsi": 60.8,
       "trend": "above_both",
-      "macd": "flat",
+      "macd": "bear",
       "news": null,
       "headlines": [
         {
-          "title": "Should You Be Worried About Home Depot Stock?",
-          "link": "https://www.trefis.com/stock/hd/articles/630519/should-you-be-worried-about-home-depot-stock/2026-12-02"
+          "title": "What Could Go Wrong At Home Depot From Here?",
+          "link": "https://www.trefis.com/stock/hd/articles/630921/what-could-go-wrong-at-home-depot-from-here/2026-12-03"
         },
         {
-          "title": "Can Home Depot's Supply-Chain Investments Improve Efficiency?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/home-depots-supply-chain-investments-142400883.html"
+          "title": "A $4,000 Monthly Dividend Paycheck That Grows 6% a Year Becomes $7,160 After 10 Years. Here\u2019s How to Build It",
+          "link": "https://247wallst.com/personal-finance/2026/12/03/a-4000-monthly-dividend-paycheck-that-grows-6-a-year-becomes-7160-after-10-years-heres-how-to-build-it/"
         }
       ]
     },
     {
       "t": "MCD",
       "s": "Consumer Discretionary",
-      "price": 276.23,
-      "day": 1.62,
-      "rsi": 59.0,
+      "price": 281.09,
+      "day": 0.89,
+      "rsi": 63.2,
       "trend": "above_both",
       "macd": "bear",
       "news": null,
       "headlines": [
         {
-          "title": "Gas, Beef, Coffee: Prices Most Likely To Fall Next",
-          "link": "https://www.trefis.com/stock/xom/articles/629928/gas-beef-coffee-prices-most-likely-to-fall-next/2026-12-02"
+          "title": "How Many Shares of Starbucks, McDonald\u2019s or Darden Pay $1,000 a Month in Dividends?",
+          "link": "https://www.tikr.com/blog/how-many-shares-of-starbucks-mcdonalds-or-darden-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261203-m4f9cx38"
         },
         {
-          "title": "Chipotle Mexican Grill vs. McDonald's: Which Stock Is a Better Buy?",
-          "link": "https://www.fool.com/coverage/better-buy/2026/12/02/chipotle-mexican-grill-vs-mcdonald-s-which-stock-is-a-better-buy/"
+          "title": "Got $1,000? Here's How Many Big Macs You Can Buy With McDonald's Dividend Each Year.",
+          "link": "https://www.fool.com/investing/2026/12/03/got-usd1-000-here-s-how-many-big-macs-you-can-buy-with-mcdonald-s-dividend-each-year/"
         }
       ]
     },
     {
       "t": "NKE",
       "s": "Consumer Discretionary",
-      "price": 35.67,
-      "day": 0.87,
-      "rsi": 47.3,
+      "price": 36.05,
+      "day": 1.66,
+      "rsi": 49.1,
       "trend": "death",
-      "macd": "bear",
+      "macd": "flat",
       "news": null,
       "headlines": [
         {
-          "title": "4 Dirt-Cheap Passive Income Dividend Stocks Yielding up to 10% That Could Explode Higher",
-          "link": "https://247wallst.com/investing/2026/12/02/4-dirt-cheap-passive-income-dividend-stocks-yielding-up-to-10-that-could-explode-higher/"
+          "title": "A $1,500,000 Portfolio in Agree Realty, Nike and Clorox Pays $67,974 a Year in Dividends. Here\u2019s What Happens if One Cuts",
+          "link": "https://www.tikr.com/blog/a-1500000-portfolio-in-agree-realty-nike-and-clorox-pays-67686-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261203-48f5f465"
         },
         {
-          "title": "Trump Says \u201cDon\u2019t Let the Dummies Fool You\u201d on Tariffs. Walmart Gets Until February",
-          "link": "https://www.tikr.com/blog/trump-says-dont-let-the-dummies-fool-you-on-tariffs-walmart-gets-until-february?ref=yahoofinance&tlnk=yf-261202-5pq5mjrp"
+          "title": "Sneakers, Jeans and Workwear in Your Closet: $90,000 Across These 3 Apparel Brands Pays More Than $2,800 a Year",
+          "link": "https://247wallst.com/investing/2026/12/03/sneakers-jeans-and-workwear-in-your-closet-90000-across-these-3-apparel-brands-pays-more-than-2800-a-year/"
         }
       ]
     },
     {
       "t": "LOW",
       "s": "Consumer Discretionary",
-      "price": 236.9,
-      "day": 0.08,
-      "rsi": 69.1,
+      "price": 238.08,
+      "day": 0.68,
+      "rsi": 69.9,
       "trend": "above_both",
       "macd": "flat",
       "news": null,
       "headlines": [
         {
-          "title": "Can Home Depot's Supply-Chain Investments Improve Efficiency?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/home-depots-supply-chain-investments-142400883.html"
+          "title": "Is Lowe's Companies (LOW) Fully Valued On Fresh Guidance And Fund Interest?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/lowes-companies-low-fully-valued-201436894.html"
         },
         {
-          "title": "Here\u2019s What Happened to $1,000 Invested in Lowe\u2019s Before the 2008 Housing Crash",
-          "link": "https://247wallst.com/investing/2026/12/01/heres-what-happened-to-1000-invested-in-lowes-before-the-2008-housing-crash/"
+          "title": "What Could Go Wrong At Home Depot From Here?",
+          "link": "https://www.trefis.com/stock/hd/articles/630921/what-could-go-wrong-at-home-depot-from-here/2026-12-03"
         }
       ]
     },
     {
       "t": "SBUX",
       "s": "Consumer Discretionary",
-      "price": 111.78,
-      "day": 2.11,
-      "rsi": 64.8,
+      "price": 109.4,
+      "day": -0.55,
+      "rsi": 59.6,
       "trend": "golden",
       "macd": "flat",
       "news": null,
       "headlines": [
         {
-          "title": "Gas, Beef, Coffee: Prices Most Likely To Fall Next",
-          "link": "https://www.trefis.com/stock/xom/articles/629928/gas-beef-coffee-prices-most-likely-to-fall-next/2026-12-02"
+          "title": "How Many Shares of Starbucks, McDonald\u2019s or Darden Pay $1,000 a Month in Dividends?",
+          "link": "https://www.tikr.com/blog/how-many-shares-of-starbucks-mcdonalds-or-darden-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261203-m4f9cx38"
         },
         {
-          "title": "Will Elevated Coffee Costs Weigh on Dutch Bros' Profitability in 2027?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/elevated-coffee-costs-weigh-dutch-125700511.html"
+          "title": "Why Should Starbucks Stock Holders Watch One Number Closely?",
+          "link": "https://www.trefis.com/stock/sbux/articles/630985/why-should-starbucks-stock-holders-watch-one-number-closely/2026-12-03"
         }
       ]
     },
     {
       "t": "BKNG",
       "s": "Consumer Discretionary",
-      "price": 151.26,
-      "day": 0.32,
-      "rsi": 45.0,
+      "price": 147.92,
+      "day": -2.3,
+      "rsi": 40.6,
       "trend": "death",
       "macd": "flat",
       "news": null,
       "headlines": [
         {
-          "title": "Should You Buy Booking Stock At This Price?",
-          "link": "https://www.trefis.com/stock/bkng/articles/630477/should-you-buy-booking-stock-at-this-price/2026-12-02"
+          "title": "Booking vs. Shopify: Which Consumer Stock Is a Better Buy for 2027?",
+          "link": "https://www.fool.com/coverage/better-buy/2026/12/03/booking-vs-shopify-which-consumer-stock-is-a-better-buy-for-2027/"
         },
         {
-          "title": "Booking Holdings Inc. (BKNG) is Attracting Investor Attention: Here is What You Should Know",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/booking-holdings-inc-bkng-attracting-130002647.html"
+          "title": "Advance Auto Parts vs. Booking Holdings: Which Stock Is a Better Buy for 2027?",
+          "link": "https://www.fool.com/coverage/better-buy/2026/12/03/advance-auto-parts-vs-booking-holdings-which-stock-is-a-better-buy-for-2027/"
         }
       ]
     },
     {
       "t": "TGT",
       "s": "Consumer Discretionary",
-      "price": 172.31,
-      "day": 0.6,
-      "rsi": 62.9,
+      "price": 175.92,
+      "day": -0.19,
+      "rsi": 66.1,
       "trend": "golden",
       "macd": "bull",
       "news": null,
       "headlines": [
         {
-          "title": "Target's Bold Store Makeover Fuels Remarkable Stock Rally",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/targets-bold-store-makeover-fuels-162259821.html"
+          "title": "What Could Go Wrong At Home Depot From Here?",
+          "link": "https://www.trefis.com/stock/hd/articles/630921/what-could-go-wrong-at-home-depot-from-here/2026-12-03"
         },
         {
-          "title": "Macy's Q3 Loss Narrower Than Expected, FY26 Outlook Raised",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/macys-q3-loss-narrower-expected-145900548.html"
+          "title": "Tariff Refunds 'Flatter' U.S. Earnings Growth. But Just How Much?",
+          "link": "https://www.investors.com/news/tariff-refunds-flatter-u-s-earnings-growth-target-rtx-lowes/?src=A00220&yptr=yahoo"
         }
       ]
     },
     {
       "t": "COST",
       "s": "Consumer Staples",
-      "price": 1089.64,
-      "day": 1.17,
-      "rsi": 66.0,
+      "price": 1095.26,
+      "day": 0.46,
+      "rsi": 67.3,
       "trend": "golden",
       "macd": "bear",
       "news": null,
       "headlines": [
         {
-          "title": "The price of AI is starting to matter as much as what it can do",
-          "link": "https://finance.yahoo.com/technology/article/the-price-of-ai-is-starting-to-matter-as-much-as-what-it-can-do-110000721.html"
+          "title": "Costco is cashing in on Americans' fear of an AI-fueled power-grid catastrophe",
+          "link": "https://finance.yahoo.com/markets/stocks/article/costco-is-cashing-in-on-americans-fear-of-an-ai-fueled-power-grid-catastrophe-154853822.html"
         },
         {
-          "title": "Target's Bold Store Makeover Fuels Remarkable Stock Rally",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/targets-bold-store-makeover-fuels-162259821.html"
+          "title": "Costco sales growth accelerates as Bank of America raises earnings forecasts",
+          "link": "https://www.proactiveinvestors.com/companies/news/1102940/costco-sales-growth-accelerates-as-bank-of-america-raises-earnings-forecasts-1102940.html"
         }
       ]
     },
     {
       "t": "WMT",
       "s": "Consumer Staples",
-      "price": 128.12,
-      "day": 0.61,
-      "rsi": 55.4,
+      "price": 126.04,
+      "day": -0.47,
+      "rsi": 50.4,
       "trend": "golden",
       "macd": "bear",
       "news": null,
       "headlines": [
         {
-          "title": "Target's Bold Store Makeover Fuels Remarkable Stock Rally",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/targets-bold-store-makeover-fuels-162259821.html"
+          "title": "Taco Bell parent Yum Brands hires a chief AI officer",
+          "link": "https://www.nrn.com/quick-service/taco-bell-parent-yum-brands-hires-a-chief-ai-officer"
         },
         {
-          "title": "What Would Thinner Margins Do To Walmart Stock?",
-          "link": "https://www.trefis.com/stock/wmt/articles/630554/what-would-thinner-margins-do-to-walmart-stock/2026-12-02"
+          "title": "Walmart (WMT) Adds Four Texas Clubs As Mexico AI Store Rollout Expands",
+          "link": "https://finance.yahoo.com/technology/ai/articles/walmart-wmt-adds-four-texas-171249418.html"
         }
       ]
     },
     {
       "t": "KO",
       "s": "Consumer Staples",
-      "price": 95.43,
-      "day": 1.54,
-      "rsi": 51.3,
-      "trend": "golden",
-      "macd": "bear",
-      "news": null,
-      "headlines": [
-        {
-          "title": "What Warren Buffett knew that Jensen Huang still doesn't",
-          "link": "https://finance.yahoo.com/video/what-warren-buffett-knew-that-jensen-huang-still-doesnt-154819236.html"
-        },
-        {
-          "title": "Warren Buffett dies at 96: What the greatest investor taught us",
-          "link": "https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html"
-        }
-      ]
-    },
-    {
-      "t": "PG",
-      "s": "Consumer Staples",
-      "price": 173.68,
-      "day": 0.96,
-      "rsi": 66.3,
-      "trend": "golden",
-      "macd": "bear",
-      "news": null,
-      "headlines": [
-        {
-          "title": "Before Ted and Todd: Top 5 Pure Warren Buffett Stocks From the Pre-2011 Era (And the 3 He Never Sold)",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/ted-todd-top-5-pure-160222516.html"
-        },
-        {
-          "title": "What Procter & Gamble Doubters Missed",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-doubters-missed-141126022.html"
-        }
-      ]
-    },
-    {
-      "t": "PEP",
-      "s": "Consumer Staples",
-      "price": 143.23,
-      "day": 1.38,
-      "rsi": 56.3,
-      "trend": "above_both",
-      "macd": "bear",
-      "news": null,
-      "headlines": [
-        {
-          "title": "Celsius vs. Monster Beverage: Which Energy Drink Stock Is a Better Buy for 2027?",
-          "link": "https://www.fool.com/coverage/better-buy/2026/12/02/celsius-vs-monster-beverage-which-energy-drink-stock-is-a-better-buy-for-2027/"
-        },
-        {
-          "title": "The Strategy Behind Coca-Cola\u2019s Planned 8% Revenue Drop in 2027",
-          "link": "https://247wallst.com/investing/2026/12/02/the-strategy-behind-coca-colas-planned-8-revenue-drop-in-2027/"
-        }
-      ]
-    },
-    {
-      "t": "PM",
-      "s": "Consumer Staples",
-      "price": 185.13,
-      "day": 3.0,
-      "rsi": 41.8,
-      "trend": "mixed",
-      "macd": "bear",
-      "news": null,
-      "headlines": [
-        {
-          "title": "Altria Is One of the Highest-Yielding Dividend Aristocrats: Here\u2019s How Much $5,000 Has Grown in 10 Years",
-          "link": "https://247wallst.com/investing/2026/12/02/altria-is-one-of-the-highest-yielding-dividend-aristocrats-heres-how-much-5000-has-grown-in-10-years/"
-        },
-        {
-          "title": "Can You Make Money Off Philip Morris Stock Now?",
-          "link": "https://www.trefis.com/stock/pm/articles/630440/can-you-make-money-off-philip-morris-stock-now/2026-12-02"
-        }
-      ]
-    },
-    {
-      "t": "MO",
-      "s": "Consumer Staples",
-      "price": 77.05,
-      "day": 1.86,
-      "rsi": 55.9,
-      "trend": "golden",
-      "macd": "bear",
-      "news": null,
-      "headlines": [
-        {
-          "title": "Altria Is One of the Highest-Yielding Dividend Aristocrats: Here\u2019s How Much $5,000 Has Grown in 10 Years",
-          "link": "https://247wallst.com/investing/2026/12/02/altria-is-one-of-the-highest-yielding-dividend-aristocrats-heres-how-much-5000-has-grown-in-10-years/"
-        },
-        {
-          "title": "Are Consumer Staples Stocks Lagging  Lamb Weston (LW) This Year?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/consumer-staples-stocks-lagging-lamb-134003361.html"
-        }
-      ]
-    },
-    {
-      "t": "MDLZ",
-      "s": "Consumer Staples",
-      "price": 67.27,
-      "day": 1.14,
-      "rsi": 58.0,
-      "trend": "golden",
-      "macd": "bear",
-      "news": null,
-      "headlines": [
-        {
-          "title": "Before Ted and Todd: Top 5 Pure Warren Buffett Stocks From the Pre-2011 Era (And the 3 He Never Sold)",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/ted-todd-top-5-pure-160222516.html"
-        },
-        {
-          "title": "How Many Shares of Mondelez or Hershey Pay $1,000 a Month in Dividends?",
-          "link": "https://www.tikr.com/blog/how-many-shares-of-mondelez-or-hershey-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261127-5jhrvx6f"
-        }
-      ]
-    },
-    {
-      "t": "CL",
-      "s": "Consumer Staples",
-      "price": 98.23,
-      "day": 1.14,
-      "rsi": 53.9,
-      "trend": "golden",
-      "macd": "bear",
-      "news": null,
-      "headlines": [
-        {
-          "title": "JPMorgan Sees 3 Rate Hikes Starting in December. 4 Dividend Stocks With the Pricing Power to Handle It",
-          "link": "https://247wallst.com/investing/2026/12/02/jpmorgan-sees-3-rate-hikes-starting-in-december-4-dividend-stocks-with-the-pricing-power-to-handle-it/"
-        },
-        {
-          "title": "Gulf oil exports inch down in November amid tanker attacks - Reuters",
-          "link": "https://finance.yahoo.com/energy/articles/gulf-oil-exports-inch-down-135236478.html"
-        }
-      ]
-    },
-    {
-      "t": "JPM",
-      "s": "Financials",
-      "price": 326.04,
-      "day": 0.6,
-      "rsi": 46.7,
-      "trend": "mixed",
-      "macd": "flat",
-      "news": null,
-      "headlines": [
-        {
-          "title": "JPMorgan Sees 3 Rate Hikes Starting in December. 4 Dividend Stocks With the Pricing Power to Handle It",
-          "link": "https://247wallst.com/investing/2026/12/02/jpmorgan-sees-3-rate-hikes-starting-in-december-4-dividend-stocks-with-the-pricing-power-to-handle-it/"
-        },
-        {
-          "title": "The Fed May Try to Shock Markets With a Half-Point Hike. Here\u2019s What Stocks Did After the Last Surprises.",
-          "link": "https://247wallst.com/investing/2026/12/02/the-fed-may-try-to-shock-markets-with-a-half-point-hike-heres-what-stocks-did-after-the-last-surprises/"
-        }
-      ]
-    },
-    {
-      "t": "V",
-      "s": "Financials",
-      "price": 431.91,
-      "day": 1.63,
-      "rsi": 62.1,
-      "trend": "golden",
-      "macd": "flat",
-      "news": null,
-      "headlines": [
-        {
-          "title": "Why Is Mastercard (MA) Being Forced To Reveal UK Card Profit Details?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/why-mastercard-ma-being-forced-141243065.html"
-        },
-        {
-          "title": "Mastercard Boosts Shareholder Returns With Dividend Hike, $16B Buyback",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-boosts-shareholder-returns-dividend-121200524.html"
-        }
-      ]
-    },
-    {
-      "t": "MA",
-      "s": "Financials",
-      "price": 673.69,
-      "day": 1.86,
-      "rsi": 64.2,
-      "trend": "golden",
-      "macd": "flat",
-      "news": null,
-      "headlines": [
-        {
-          "title": "Mastercard Approves 15% Dividend Hike, Authorizes Billions in Buyback",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-approves-15-dividend-hike-151014172.html"
-        },
-        {
-          "title": "Why Is Mastercard (MA) Being Forced To Reveal UK Card Profit Details?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/why-mastercard-ma-being-forced-141243065.html"
-        }
-      ]
-    },
-    {
-      "t": "BAC",
-      "s": "Financials",
-      "price": 48.9,
-      "day": 0.42,
-      "rsi": 42.8,
-      "trend": "death",
-      "macd": "bull",
-      "news": null,
-      "headlines": [
-        {
-          "title": "Moynihan: Commercial Lending \u201cGrew in Every Client Segment.\u201d So Why Did Bank of America\u2019s FICC Revenue Fall 17%?",
-          "link": "https://www.tikr.com/blog/moynihan-commercial-lending-grew-in-every-client-segment-so-why-did-bank-of-americas-ficc-revenue-fall-17?ref=yahoofinance&tlnk=yf-261202-mh869vj7"
-        },
-        {
-          "title": "5 Warren Buffett Dividend Stocks That Earn Far More Than They Pay Out",
-          "link": "https://247wallst.com/investing/2026/12/02/5-warren-buffett-dividend-stocks-that-earn-far-more-than-they-pay-out/"
-        }
-      ]
-    },
-    {
-      "t": "WFC",
-      "s": "Financials",
-      "price": 82.8,
-      "day": 1.61,
-      "rsi": 50.9,
-      "trend": "golden",
-      "macd": "flat",
-      "news": null,
-      "headlines": [
-        {
-          "title": "Before Ted and Todd: Top 5 Pure Warren Buffett Stocks From the Pre-2011 Era (And the 3 He Never Sold)",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/ted-todd-top-5-pure-160222516.html"
-        },
-        {
-          "title": "Wells Fargo & Company (WFC) Is a Trending Stock: Facts to Know Before Betting on It",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-company-wfc-trending-130004914.html"
-        }
-      ]
-    },
-    {
-      "t": "GS",
-      "s": "Financials",
-      "price": 849.47,
-      "day": 0.05,
-      "rsi": 46.5,
-      "trend": "death",
-      "macd": "flat",
-      "news": null,
-      "headlines": [
-        {
-          "title": "Warren Buffett dies at 96: What the greatest investor taught us",
-          "link": "https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html"
-        },
-        {
-          "title": "Warren Buffett Built a $158 Billion Fortune Following a Few Simple Rules. They Still Work Today.",
-          "link": "https://247wallst.com/investing/2026/12/02/warren-buffett-built-a-158-billion-fortune-following-a-few-simple-rules-they-still-work-today/"
-        }
-      ]
-    },
-    {
-      "t": "MS",
-      "s": "Financials",
-      "price": 176.26,
-      "day": 0.83,
-      "rsi": 46.1,
-      "trend": "death",
-      "macd": "bear",
-      "news": null,
-      "headlines": [
-        {
-          "title": "US SEC says Morgan Stanley settled charges of security-based swap reporting violations",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/us-sec-says-morgan-stanley-145017874.html"
-        },
-        {
-          "title": "JPMorgan Launches Insights IQ: Can AI Drive Asset Management Growth?",
-          "link": "https://finance.yahoo.com/technology/ai/articles/jpmorgan-launches-insights-iq-ai-141500493.html"
-        }
-      ]
-    },
-    {
-      "t": "AXP",
-      "s": "Financials",
-      "price": 321.01,
-      "day": 2.07,
-      "rsi": 55.3,
-      "trend": "above_both",
-      "macd": "flat",
-      "news": null,
-      "headlines": [
-        {
-          "title": "What Warren Buffett knew that Jensen Huang still doesn't",
-          "link": "https://finance.yahoo.com/video/what-warren-buffett-knew-that-jensen-huang-still-doesnt-154819236.html"
-        },
-        {
-          "title": "Warren Buffett dies at 96: What the greatest investor taught us",
-          "link": "https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html"
-        }
-      ]
-    },
-    {
-      "t": "C",
-      "s": "Financials",
-      "price": 119.44,
-      "day": 0.29,
-      "rsi": 49.9,
-      "trend": "death",
-      "macd": "bull",
-      "news": null,
-      "headlines": [
-        {
-          "title": "Citi sees Dutch life insurers better positioned than UK peers as retirement market shifts",
-          "link": "https://www.proactiveinvestors.com/companies/news/1102825/citi-sees-dutch-life-insurers-better-positioned-than-uk-peers-as-retirement-market-shifts-1102825.html"
-        },
-        {
-          "title": "Okta Stock Slumps After \u2018Solid\u2019 Q3 Results: Stifel Says Wall Street\u2019s Bar Was Too High, While Citi Watches For \u2018More Visible And Durable Topline Inflection\u2019",
-          "link": "https://stocktwits.com/news-articles/markets/equity/okta-stock-slumps-after-solid-q3-results-stifel-says-wall-street-bar-was-too-high-while-citi-watches-for-more-visible-and-durable-topline-inflection/cN5TNxHR9pF"
-        }
-      ]
-    },
-    {
-      "t": "SCHW",
-      "s": "Financials",
-      "price": 93.89,
-      "day": 0.41,
-      "rsi": 53.9,
-      "trend": "mixed",
-      "macd": "bull",
-      "news": null,
-      "headlines": [
-        {
-          "title": "What Warren Buffett knew that Jensen Huang still doesn't",
-          "link": "https://finance.yahoo.com/video/what-warren-buffett-knew-that-jensen-huang-still-doesnt-154819236.html"
-        },
-        {
-          "title": "Will MST Financial Acquisition Strengthen SNEX's Australian Business?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/mst-financial-acquisition-strengthen-snexs-145600980.html"
-        }
-      ]
-    },
-    {
-      "t": "BLK",
-      "s": "Financials",
-      "price": 1175.58,
-      "day": 0.78,
-      "rsi": 53.8,
-      "trend": "golden",
-      "macd": "bear",
-      "news": null,
-      "headlines": [
-        {
-          "title": "Bitcoin Could Hit $48,200 After Two Triggers, Says Bitfinex, as BlackRock's ETF Sheds $398M",
-          "link": "https://www.ccn.com/news/crypto/bitcoin-48200-bitfinex-two-triggers-etf-tracker-shows-314m-exit/"
-        },
-        {
-          "title": "Health Care Roundup: Market Talk",
-          "link": "https://www.wsj.com/business/health-care-roundup-market-talk-ceaa997b?siteid=yhoof2&yptr=yahoo"
-        }
-      ]
-    },
-    {
-      "t": "SPGI",
-      "s": "Financials",
-      "price": 468.5,
-      "day": 1.75,
-      "rsi": 60.0,
-      "trend": "golden",
-      "macd": "bear",
-      "news": null,
-      "headlines": [
-        {
-          "title": "How GPU Compute Pricing Will Impact S&P Global Stock",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/gpu-compute-pricing-impact-p-180734463.html"
-        },
-        {
-          "title": "Why Is S&P Global (SPGI) Redrawing AI Benchmarks And Market Classifications?",
-          "link": "https://finance.yahoo.com/technology/ai/articles/why-p-global-spgi-redrawing-171049424.html"
-        }
-      ]
-    },
-    {
-      "t": "LLY",
-      "s": "Health Care",
-      "price": 1414.19,
-      "day": 2.7,
-      "rsi": 59.2,
-      "trend": "golden",
-      "macd": "bear",
-      "news": null,
-      "headlines": [
-        {
-          "title": "T. Rowe Price Runs a Dividend Growth ETF, and It\u2019s Going Head to Head With VIG",
-          "link": "https://247wallst.com/investing/etf/2026/12/02/t-rowe-price-runs-a-dividend-growth-etf-and-its-going-head-to-head-with-vig/"
-        },
-        {
-          "title": "Management Raised the Bar For Eli Lilly Stock; Does The Chart Agree?",
-          "link": "https://www.trefis.com/stock/lly/articles/630515/management-raised-the-bar-for-eli-lilly-stock-does-the-chart-agree-2/2026-12-02"
-        }
-      ]
-    },
-    {
-      "t": "UNH",
-      "s": "Health Care",
-      "price": 356.8,
-      "day": 1.77,
-      "rsi": 41.8,
-      "trend": "below_both",
-      "macd": "bear",
-      "news": null,
-      "headlines": [
-        {
-          "title": "Health Care Prices Rose 51%. Why Did Bills Double?",
-          "link": "https://www.trefis.com/stock/unh/articles/630327/health-care-prices-rose-51-why-did-bills-double/2026-12-02"
-        },
-        {
-          "title": "UnitedHealth Gets Booted Off Goldman Conviction List. 5 Stocks It Added.",
-          "link": "https://www.barrons.com/articles/unitedhealth-stock-goldman-dd17be7d?siteid=yhoof2&yptr=yahoo"
-        }
-      ]
-    },
-    {
-      "t": "JNJ",
-      "s": "Health Care",
-      "price": 270.32,
-      "day": 1.7,
+      "price": 94.83,
+      "day": 0.26,
       "rsi": 49.2,
       "trend": "golden",
       "macd": "bear",
       "news": null,
       "headlines": [
         {
-          "title": "J&J's Icotyde Meets Phase II Goal in Crohn's Disease Study",
-          "link": "https://finance.yahoo.com/healthcare/articles/j-js-icotyde-meets-phase-144700834.html"
+          "title": "What Will Greg Abel Do With Berkshire Hathaway's $377.4 Billion Cash Pile After Warren Buffett?",
+          "link": "https://www.fool.com/investing/2026/12/03/what-will-greg-abel-do-with-berkshire-hathaway-s-usd377-4-billion-cash-pile-after-warren-buffett/"
         },
         {
-          "title": "A $28 Billion Fund Bought These 3 Dividend Stocks Last Quarter",
-          "link": "https://www.tikr.com/blog/a-28-billion-fund-bought-these-3-dividend-stocks-last-quarter?ref=yahoofinancedividend&tlnk=yf-261202-f7r55jf5"
+          "title": "Jim Cramer: Coca-Cola Is \u201cthe Only Safety Stock That\u2019s Still Safe\u201d",
+          "link": "https://247wallst.com/investing/2026/12/03/jim-cramer-coca-cola-is-the-only-safety-stock-thats-still-safe/"
+        }
+      ]
+    },
+    {
+      "t": "PG",
+      "s": "Consumer Staples",
+      "price": 175.14,
+      "day": 0.47,
+      "rsi": 68.7,
+      "trend": "golden",
+      "macd": "flat",
+      "news": null,
+      "headlines": [
+        {
+          "title": "A $4,000 Monthly Dividend Paycheck That Grows 6% a Year Becomes $7,160 After 10 Years. Here\u2019s How to Build It",
+          "link": "https://247wallst.com/personal-finance/2026/12/03/a-4000-monthly-dividend-paycheck-that-grows-6-a-year-becomes-7160-after-10-years-heres-how-to-build-it/"
+        },
+        {
+          "title": "Here's What $1,000 a Month From SCHD Costs Now",
+          "link": "https://www.fool.com/investing/2026/12/03/what-usd1000-month-from-schd-etf-costs-now/"
+        }
+      ]
+    },
+    {
+      "t": "PEP",
+      "s": "Consumer Staples",
+      "price": 139.51,
+      "day": -1.32,
+      "rsi": 48.2,
+      "trend": "mixed",
+      "macd": "bear",
+      "news": null,
+      "headlines": [
+        {
+          "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
+          "link": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html"
+        },
+        {
+          "title": "A $4,000 Monthly Dividend Paycheck That Grows 6% a Year Becomes $7,160 After 10 Years. Here\u2019s How to Build It",
+          "link": "https://247wallst.com/personal-finance/2026/12/03/a-4000-monthly-dividend-paycheck-that-grows-6-a-year-becomes-7160-after-10-years-heres-how-to-build-it/"
+        }
+      ]
+    },
+    {
+      "t": "PM",
+      "s": "Consumer Staples",
+      "price": 188.07,
+      "day": 1.36,
+      "rsi": 45.9,
+      "trend": "mixed",
+      "macd": "bear",
+      "news": null,
+      "headlines": [
+        {
+          "title": "Want $3,000 in Reliable Passive Income? Invest $15,000 in Each of These 4 Dividend Stocks",
+          "link": "https://247wallst.com/investing/2026/12/03/want-3000-in-reliable-passive-income-invest-15000-in-each-of-these-4-dividend-stocks/"
+        },
+        {
+          "title": "11 Big Funds Bought Philip Morris International Last Quarter, While 9 Sold. Who\u2019s Right?",
+          "link": "https://www.tikr.com/blog/philip-morris-international-stock-funds-bought-sold-13f?ref=yahoofinance&tlnk=yf-261203-qp85f3xr"
+        }
+      ]
+    },
+    {
+      "t": "MO",
+      "s": "Consumer Staples",
+      "price": 77.11,
+      "day": -0.3,
+      "rsi": 55.8,
+      "trend": "golden",
+      "macd": "bear",
+      "news": null,
+      "headlines": [
+        {
+          "title": "Is Altria a No-Brainer Dividend Stock Buy Right Now?",
+          "link": "https://www.fool.com/investing/2026/12/03/is-altria-a-no-brainer-dividend-stock-buy-right-now/"
+        },
+        {
+          "title": "At a 6.5% Yield, Every $1,000 a Month in Income Takes About $185,000 Invested. Here\u2019s the Portfolio Behind That Number",
+          "link": "https://247wallst.com/personal-finance/2026/12/03/at-a-6-5-yield-every-1000-a-month-in-income-takes-about-185000-invested-heres-the-portfolio-behind-that-number/"
+        }
+      ]
+    },
+    {
+      "t": "MDLZ",
+      "s": "Consumer Staples",
+      "price": 66.46,
+      "day": -0.75,
+      "rsi": 53.2,
+      "trend": "golden",
+      "macd": "bear",
+      "news": null,
+      "headlines": [
+        {
+          "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
+          "link": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html"
+        },
+        {
+          "title": "United Natural Set to Release Q1 Earnings: Key Insights for Investors",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/united-natural-set-release-q1-142400317.html"
+        }
+      ]
+    },
+    {
+      "t": "CL",
+      "s": "Consumer Staples",
+      "price": 98.45,
+      "day": -0.13,
+      "rsi": 54.4,
+      "trend": "golden",
+      "macd": "bear",
+      "news": null,
+      "headlines": [
+        {
+          "title": "Oil falls amid thin trading; Middle East tensions sustain supply concerns",
+          "link": "https://finance.yahoo.com/energy/articles/oil-extends-three-day-rally-014027565.html"
+        },
+        {
+          "title": "JPMorgan Sees 3 Rate Hikes Starting in December. 4 Dividend Stocks With the Pricing Power to Handle It",
+          "link": "https://247wallst.com/investing/2026/12/02/jpmorgan-sees-3-rate-hikes-starting-in-december-4-dividend-stocks-with-the-pricing-power-to-handle-it/"
+        }
+      ]
+    },
+    {
+      "t": "JPM",
+      "s": "Financials",
+      "price": 320.95,
+      "day": -1.28,
+      "rsi": 42.2,
+      "trend": "below_both",
+      "macd": "flat",
+      "news": null,
+      "headlines": [
+        {
+          "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
+          "link": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html"
+        },
+        {
+          "title": "JPMorgan Chase (JPM) Hit By Cyber Incident That Delayed Payments And Disrupted Banking",
+          "link": "https://finance.yahoo.com/technology/ai/articles/jpmorgan-chase-jpm-hit-cyber-190819677.html"
+        }
+      ]
+    },
+    {
+      "t": "V",
+      "s": "Financials",
+      "price": 430.14,
+      "day": -0.69,
+      "rsi": 60.1,
+      "trend": "golden",
+      "macd": "flat",
+      "news": null,
+      "headlines": [
+        {
+          "title": "Can Visa Turn AI-Powered Fraud Protection Into Revenue Growth?",
+          "link": "https://finance.yahoo.com/technology/ai/articles/visa-turn-ai-powered-fraud-171100433.html"
+        },
+        {
+          "title": "Mastercard Soars 39.5% in 6 Months, Outruns Visa & AmEx: Buy or Wait?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-soars-39-5-6-133100488.html"
+        }
+      ]
+    },
+    {
+      "t": "MA",
+      "s": "Financials",
+      "price": 666.77,
+      "day": -0.81,
+      "rsi": 60.5,
+      "trend": "golden",
+      "macd": "flat",
+      "news": null,
+      "headlines": [
+        {
+          "title": "Can Visa Turn AI-Powered Fraud Protection Into Revenue Growth?",
+          "link": "https://finance.yahoo.com/technology/ai/articles/visa-turn-ai-powered-fraud-171100433.html"
+        },
+        {
+          "title": "Mastercard Soars 39.5% in 6 Months, Outruns Visa & AmEx: Buy or Wait?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-soars-39-5-6-133100488.html"
+        }
+      ]
+    },
+    {
+      "t": "BAC",
+      "s": "Financials",
+      "price": 47.49,
+      "day": -2.08,
+      "rsi": 34.9,
+      "trend": "death",
+      "macd": "bull",
+      "news": null,
+      "headlines": [
+        {
+          "title": "Bank of America Warns of 3 Rate Hikes: 4 High-Yield Energy Stocks Built to Profit Right Now",
+          "link": "https://247wallst.com/investing/2026/12/03/bank-of-america-warns-of-3-rate-hikes-4-high-yield-energy-stocks-built-to-profit-right-now/"
+        },
+        {
+          "title": "Costco sales growth accelerates as Bank of America raises earnings forecasts",
+          "link": "https://www.proactiveinvestors.com/companies/news/1102940/costco-sales-growth-accelerates-as-bank-of-america-raises-earnings-forecasts-1102940.html"
+        }
+      ]
+    },
+    {
+      "t": "WFC",
+      "s": "Financials",
+      "price": 81.01,
+      "day": -1.04,
+      "rsi": 44.3,
+      "trend": "below_both",
+      "macd": "bear",
+      "news": null,
+      "headlines": [
+        {
+          "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
+          "link": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html"
+        },
+        {
+          "title": "The Zacks Analyst Blog Highlights Shell, Amgen, Wells Fargo, Acorn Energy and SCI Engineered Materials",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-shell-135200163.html"
+        }
+      ]
+    },
+    {
+      "t": "GS",
+      "s": "Financials",
+      "price": 843.05,
+      "day": -0.46,
+      "rsi": 46.2,
+      "trend": "death",
+      "macd": "bull",
+      "news": null,
+      "headlines": [
+        {
+          "title": "AI is starting to take American jobs: Goldman Sachs",
+          "link": "https://finance.yahoo.com/video/ai-is-starting-to-take-american-jobs-goldman-sachs-152542892.html"
+        },
+        {
+          "title": "Micron Soars 5% on Goldman Upgrade: Analyst Sees Demand Holding \u201cDespite a Reversal in Investor Sentiment\u201d",
+          "link": "https://www.tikr.com/blog/micron-soars-5-on-goldman-upgrade-analyst-sees-demand-holding-despite-a-reversal-in-investor-sentiment?ref=yahoofinance&tlnk=yf-261203-vvxw263c"
+        }
+      ]
+    },
+    {
+      "t": "MS",
+      "s": "Financials",
+      "price": 173.71,
+      "day": -0.62,
+      "rsi": 43.2,
+      "trend": "death",
+      "macd": "flat",
+      "news": null,
+      "headlines": [
+        {
+          "title": "Fed Tightening Cycle Could Continue Through March if Inflation Remains Hot, Morgan Stanley Says",
+          "link": "https://finance.yahoo.com/economy/policy/articles/fed-tightening-cycle-could-continue-175644460.html"
+        },
+        {
+          "title": "Morgan Stanley 'Bullish' On 2027 AI Enterprise Spending, Names These Stocks Winners",
+          "link": "https://www.investors.com/news/technology/ai-stocks-amazon-stock-ai-outlook-2027-morgan-stanley/?src=A00220&yptr=yahoo"
+        }
+      ]
+    },
+    {
+      "t": "AXP",
+      "s": "Financials",
+      "price": 313.18,
+      "day": -2.26,
+      "rsi": 47.4,
+      "trend": "death",
+      "macd": "flat",
+      "news": null,
+      "headlines": [
+        {
+          "title": "What Will Greg Abel Do With Berkshire Hathaway's $377.4 Billion Cash Pile After Warren Buffett?",
+          "link": "https://www.fool.com/investing/2026/12/03/what-will-greg-abel-do-with-berkshire-hathaway-s-usd377-4-billion-cash-pile-after-warren-buffett/"
+        },
+        {
+          "title": "Jim Cramer: Coca-Cola Is \u201cthe Only Safety Stock That\u2019s Still Safe\u201d",
+          "link": "https://247wallst.com/investing/2026/12/03/jim-cramer-coca-cola-is-the-only-safety-stock-thats-still-safe/"
+        }
+      ]
+    },
+    {
+      "t": "C",
+      "s": "Financials",
+      "price": 117.61,
+      "day": -1.31,
+      "rsi": 46.1,
+      "trend": "death",
+      "macd": "bull",
+      "news": null,
+      "headlines": [
+        {
+          "title": "Citi Sees S&P 500 Climbing 10% to 8,300 in 2027",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/citi-sees-p-500-climbing-160412679.html"
+        },
+        {
+          "title": "Citi\u2019s Top Brazil Software Stocks for 2027",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/citi-top-brazil-software-stocks-145046124.html"
+        }
+      ]
+    },
+    {
+      "t": "SCHW",
+      "s": "Financials",
+      "price": 90.51,
+      "day": -2.0,
+      "rsi": 41.9,
+      "trend": "death",
+      "macd": "bull",
+      "news": null,
+      "headlines": [
+        {
+          "title": "IBKR Sees 21% Y/Y Rise in November 2026 Client DARTs: What Drove It?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/ibkr-sees-21-y-y-144700760.html"
+        },
+        {
+          "title": "Why Recent Retirees Should Fear A Steep Stock Market Decline",
+          "link": "https://www.investors.com/etfs-and-funds/retirement/retirement-recent-retirees-should-fear-a-steep-stock-market-decline/?src=A00220&yptr=yahoo"
+        }
+      ]
+    },
+    {
+      "t": "BLK",
+      "s": "Financials",
+      "price": 1157.05,
+      "day": -0.9,
+      "rsi": 49.6,
+      "trend": "golden",
+      "macd": "bear",
+      "news": null,
+      "headlines": [
+        {
+          "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
+          "link": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html"
+        },
+        {
+          "title": "BlackRock (BLK) Executes First Fully Electronic Agency MBS Portfolio Trade",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/blackrock-blk-executes-first-fully-171544538.html"
+        }
+      ]
+    },
+    {
+      "t": "SPGI",
+      "s": "Financials",
+      "price": 460.91,
+      "day": -1.51,
+      "rsi": 54.2,
+      "trend": "golden",
+      "macd": "bear",
+      "news": null,
+      "headlines": [
+        {
+          "title": "DATAWATCH: Russia's services PMI falls to 49.2 in November",
+          "link": "http://www.intellinews.com/datawatch-russia-s-services-pmi-falls-to-49-2-in-november-490769/"
+        },
+        {
+          "title": "DATAWATCH: Saudi Arabia's PMI falls to 52.3 in November, a 6-month low",
+          "link": "http://www.intellinews.com/datawatch-saudi-arabia-s-pmi-falls-to-52-3-in-november-a-6-month-low-490767/"
+        }
+      ]
+    },
+    {
+      "t": "LLY",
+      "s": "Health Care",
+      "price": 1390.82,
+      "day": -1.4,
+      "rsi": 54.5,
+      "trend": "golden",
+      "macd": "bear",
+      "news": null,
+      "headlines": [
+        {
+          "title": "Novo Nordisk Stock Is 72% Below Its Record. Does the New Ozempic Pill Make It a Buy?",
+          "link": "https://247wallst.com/investing/2026/12/03/novo-nordisk-stock-is-72-below-its-record-does-the-new-ozempic-pill-make-it-a-buy/"
+        },
+        {
+          "title": "The Dow Is Up 6.5% in 7 Days While Nvidia Drags Tech Down",
+          "link": "https://247wallst.com/investing/2026/12/03/the-dow-is-up-6-5-in-7-days-while-nvidia-drags-tech-down/"
+        }
+      ]
+    },
+    {
+      "t": "UNH",
+      "s": "Health Care",
+      "price": 363.01,
+      "day": 1.05,
+      "rsi": 45.2,
+      "trend": "below_both",
+      "macd": "flat",
+      "news": null,
+      "headlines": [
+        {
+          "title": "The Dow Is Up 6.5% in 7 Days While Nvidia Drags Tech Down",
+          "link": "https://247wallst.com/investing/2026/12/03/the-dow-is-up-6-5-in-7-days-while-nvidia-drags-tech-down/"
+        },
+        {
+          "title": "UnitedHealthcare pledges fewer coverage changes, faster doctor payments in 2027",
+          "link": "https://www.healthcaredive.com/news/unitedhealthcare-limits-coverage-changes-speeds-payment-noel-pledge/876187/"
+        }
+      ]
+    },
+    {
+      "t": "JNJ",
+      "s": "Health Care",
+      "price": 264.3,
+      "day": -1.21,
+      "rsi": 43.3,
+      "trend": "mixed",
+      "macd": "bear",
+      "news": null,
+      "headlines": [
+        {
+          "title": "A $4,000 Monthly Dividend Paycheck That Grows 6% a Year Becomes $7,160 After 10 Years. Here\u2019s How to Build It",
+          "link": "https://247wallst.com/personal-finance/2026/12/03/a-4000-monthly-dividend-paycheck-that-grows-6-a-year-becomes-7160-after-10-years-heres-how-to-build-it/"
+        },
+        {
+          "title": "Gilead's Cancer-Treatment Data Unlikely to Outshine Rival Carvykti, RBC Says",
+          "link": "https://finance.yahoo.com/healthcare/articles/gilead-apos-cancer-treatment-data-183533136.html"
         }
       ]
     },
     {
       "t": "ABBV",
       "s": "Health Care",
-      "price": 287.45,
-      "day": 0.92,
-      "rsi": 49.1,
+      "price": 285.58,
+      "day": -0.22,
+      "rsi": 47.1,
       "trend": "golden",
       "macd": "bear",
       "news": null,
       "headlines": [
         {
-          "title": "AbbVie Plans Phase III Depression Drug Trial, Eyes Obesity Expansion and SKYRIZI Growth",
-          "link": "https://www.marketbeat.com/instant-alerts/event-abbvie-plans-phase-iii-depression-drug-trial-eyes-obesity-expansion-and-skyrizi-growth-2026-12-02/?utm_source=yahoofinance&utm_medium=yahoofinance"
+          "title": "FDA Accepts Pfizer's Filing for Expanded Use of Litfulo in Vitiligo",
+          "link": "https://finance.yahoo.com/healthcare/articles/fda-accepts-pfizers-filing-expanded-161700162.html"
         },
         {
-          "title": "AbbVie vs. Novo Nordisk: Which Pharmaceutical Stock Is a Better Buy for 2027?",
-          "link": "https://www.fool.com/coverage/better-buy/2026/12/02/abbvie-vs-novo-nordisk-which-pharmaceutical-stock-is-a-better-buy-for-2027/"
+          "title": "Can Qulipta and Ubrelvy Expand AbbVie's Reach in the Migraine Market?",
+          "link": "https://finance.yahoo.com/healthcare/articles/qulipta-ubrelvy-expand-abbvies-reach-161600031.html"
         }
       ]
     },
     {
       "t": "MRK",
       "s": "Health Care",
-      "price": 144.46,
-      "day": 2.38,
-      "rsi": 52.9,
-      "trend": "golden",
+      "price": 142.73,
+      "day": 0.01,
+      "rsi": 50.2,
+      "trend": "mixed",
       "macd": "bull",
       "news": null,
       "headlines": [
         {
-          "title": "Could You Have Seen Moderna Stock's Run Coming?",
-          "link": "https://www.trefis.com/stock/mrna/articles/630548/could-you-have-seen-moderna-stock-s-run-coming/2026-12-02"
+          "title": "Sell Moderna Stock, Says Deutsche Bank. It Hasn\u2019t Said That Since the Pandemic.",
+          "link": "https://www.barrons.com/articles/sell-moderna-stock-deutsche-bank-rating-0d58fa7c?siteid=yhoof2&yptr=yahoo"
         },
         {
-          "title": "Rocket Companies stock jumps on mortgage giant's looming addition to the S&P 500",
-          "link": "https://finance.yahoo.com/markets/stocks/article/rocket-companies-stock-jumps-on-mortgage-giants-looming-addition-to-the-sp-500-155258911.html"
+          "title": "Could You Have Seen Moderna's $24-To-$253 Run Coming?",
+          "link": "https://www.trefis.com/stock/mrna/articles/631061/could-you-have-seen-moderna-s-24-to-253-run-coming/2026-12-03"
         }
       ]
     },
     {
       "t": "PFE",
       "s": "Health Care",
-      "price": 28.74,
-      "day": 1.66,
-      "rsi": 51.8,
-      "trend": "golden",
+      "price": 28.31,
+      "day": -1.07,
+      "rsi": 46.6,
+      "trend": "mixed",
       "macd": "flat",
       "news": null,
       "headlines": [
         {
-          "title": "Pfizer vs. Vertex Pharmaceuticals: Which Pharmaceutical Stock Is a Better Buy for 2027?",
-          "link": "https://www.fool.com/coverage/better-buy/2026/12/02/pfizer-vs-vertex-pharmaceuticals-which-pharmaceutical-stock-is-a-better-buy-for-2027/"
+          "title": "Moderna Sinks 6% as Deutsche Bank Cuts to Sell, Sees No \u201cRealistic Scenario\u201d for Upside",
+          "link": "https://www.tikr.com/blog/moderna-sinks-6-as-deutsche-bank-cuts-to-sell-sees-no-realistic-scenario-for-upside?ref=yahoofinance&tlnk=yf-261203-h935c4hj"
         },
         {
-          "title": "Pfizer Yields 6%, but AbbVie Has the Edge in Dividend Growth and Coverage",
-          "link": "https://247wallst.com/investing/2026/12/02/pfizer-yields-6-but-abbvie-has-the-edge-in-dividend-growth-and-coverage/"
+          "title": "Michael Burry Is Betting Against Warren Buffett\u2019s Favorite Stocks. It\u2019s No Longer Just the AI Bubble He\u2019s Targeting.",
+          "link": "https://247wallst.com/investing/2026/12/03/michael-burry-is-betting-against-warren-buffetts-favorite-stocks-its-no-longer-just-the-ai-bubble-hes-targeting/"
         }
       ]
     },
     {
       "t": "TMO",
       "s": "Health Care",
-      "price": 697.62,
-      "day": 3.05,
-      "rsi": 53.5,
+      "price": 694.79,
+      "day": -1.1,
+      "rsi": 52.1,
       "trend": "golden",
       "macd": "bear",
       "news": null,
       "headlines": [
         {
-          "title": "Thermo Fisher Scientific (TMO) Rebounds as Organic Revenue Growth Improves",
-          "link": "https://finance.yahoo.com/healthcare/articles/thermo-fisher-scientific-tmo-rebounds-161237647.html"
+          "title": "Jim Cramer Says Thermo Fisher Stock Is Going to $1,000",
+          "link": "https://247wallst.com/investing/2026/12/03/jim-cramer-says-thermo-fisher-stock-is-going-to-1000/"
         },
         {
-          "title": "Here\u2019s What Protects IQVIA Holdings (IQV) Against AI Replication",
-          "link": "https://finance.yahoo.com/healthcare/articles/protects-iqvia-holdings-iqv-against-160948035.html"
+          "title": "Dow Jumps 300 Points, Nasdaq Pares Losses: Exelixis, Heico, Thermo Fisher In Focus",
+          "link": "https://www.investors.com/ibd-videos/videos/dow-jumps-300-points-nasdaq-pares-losses-exelixis-heico-thermo-fisher-in-focus?src=A00220&yptr=yahoo"
         }
       ]
     },
     {
       "t": "ABT",
       "s": "Health Care",
-      "price": 107.31,
-      "day": 2.34,
-      "rsi": 53.0,
-      "trend": "golden",
+      "price": 102.07,
+      "day": -3.78,
+      "rsi": 41.3,
+      "trend": "mixed",
       "macd": "bear",
       "news": null,
       "headlines": [
         {
-          "title": "Abbott wins FDA approval for next-generation LAA occluder",
-          "link": "https://www.medtechdive.com/news/abbott-wins-fda-approval-for-next-generation-laa-occluder/876098/"
+          "title": "Abbott, Dexcom Collapse. Medicare Recommends CGM Coverage \u2014 For Some.",
+          "link": "https://www.investors.com/news/technology/abbott-stock-dexcom-stock-cgm-medicare-type-2-diabetes/?src=A00220&yptr=yahoo"
         },
         {
-          "title": "Is Abbott Laboratories (ABT) Cheap After Its New FDA Approval?",
-          "link": "https://finance.yahoo.com/healthcare/articles/abbott-laboratories-abt-cheap-fda-191058843.html"
+          "title": "DexCom\u2019s Proposed Medicare Expansion Looks Like a Win\u2014Until You Read the Fine Print",
+          "link": "https://www.barrons.com/articles/dexcom-stock-medicare-glucose-monitor-coverage-80990bd1?siteid=yhoof2&yptr=yahoo"
         }
       ]
     },
     {
       "t": "DHR",
       "s": "Health Care",
-      "price": 229.65,
-      "day": 2.16,
-      "rsi": 51.9,
+      "price": 228.35,
+      "day": -0.14,
+      "rsi": 50.4,
       "trend": "golden",
       "macd": "bear",
       "news": null,
       "headlines": [
         {
-          "title": "Danaher Corporation (DHR) is Officially the #25 Stock Among Hedge Funds",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/danaher-corporation-dhr-officially-25-225643151.html"
+          "title": "What Is Danaher (DHR) Building With Its New AI Lab Partnership?",
+          "link": "https://finance.yahoo.com/technology/ai/articles/danaher-dhr-building-ai-lab-162259142.html"
         },
         {
-          "title": "If You Ran Revvity, Which Fix Pays $229 Million?",
-          "link": "https://www.trefis.com/stock/rvty/articles/629769/if-you-ran-revvity-which-fix-pays-229-million/2026-11-30"
+          "title": "Stephen Mandel\u2019s Lone Pine Opened a 4.9 Million Share Danaher Position Worth About $1.1 Billion",
+          "link": "https://247wallst.com/investing/2026/12/03/stephen-mandels-lone-pine-opened-a-4-9-million-share-danaher-position-worth-about-1-1-billion/"
         }
       ]
     },
     {
       "t": "AMGN",
       "s": "Health Care",
-      "price": 484.7,
-      "day": 3.87,
-      "rsi": 65.2,
+      "price": 477.52,
+      "day": -1.01,
+      "rsi": 61.2,
       "trend": "golden",
       "macd": "bull",
       "news": null,
       "headlines": [
         {
-          "title": "Wells Fargo lifts Amgen, cuts Gilead: Here\u2019s why",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-lifts-amgen-cuts-155249143.html"
+          "title": "Amgen (AMGN) Phase 3 Sj\u00f6gren's Trial Puts Dazodalibep Near A First Of Its Kind Treatment",
+          "link": "https://finance.yahoo.com/healthcare/articles/amgen-amgn-phase-3-sj-201626131.html"
         },
         {
-          "title": "Dow Moves Toward Seventh Straight Gain",
-          "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-02-2026/card/dow-moves-toward-seventh-straight-gain-D0G8Wjqv0JxaWbcMjGiX?siteid=yhoof2&yptr=yahoo"
+          "title": "The Dow Is Up 6.5% in 7 Days While Nvidia Drags Tech Down",
+          "link": "https://247wallst.com/investing/2026/12/03/the-dow-is-up-6-5-in-7-days-while-nvidia-drags-tech-down/"
         }
       ]
     },
     {
       "t": "BMY",
       "s": "Health Care",
-      "price": 63.25,
-      "day": 2.56,
-      "rsi": 56.7,
+      "price": 63.13,
+      "day": 0.08,
+      "rsi": 56.3,
       "trend": "golden",
       "macd": "bull",
       "news": null,
       "headlines": [
         {
-          "title": "Bristol Myers Squibb vs. Eli Lilly: Which Pharma Stock Is a Better Buy for 2027?",
-          "link": "https://www.fool.com/coverage/better-buy/2026/12/02/bristol-myers-squibb-vs-eli-lilly-which-pharma-stock-is-a-better-buy-for-2027/"
+          "title": "Bristol Myers Squibb (BMY) Reports Pivotal Lupus Trial Results For Sotyktu",
+          "link": "https://finance.yahoo.com/healthcare/articles/bristol-myers-squibb-bmy-reports-201218389.html"
         },
         {
-          "title": "Investors Heavily Search Bristol Myers Squibb Company (BMY): Here is What You Need to Know",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-bristol-myers-130004855.html"
+          "title": "3 Healthcare Dividend Stocks Built Around Products Patients Need in Any Economy",
+          "link": "https://247wallst.com/investing/2026/12/03/3-healthcare-dividend-stocks-built-around-products-patients-need-in-any-economy/"
         }
       ]
     },
     {
       "t": "GILD",
       "s": "Health Care",
-      "price": 175.26,
-      "day": 0.51,
-      "rsi": 62.0,
+      "price": 171.8,
+      "day": -1.38,
+      "rsi": 55.5,
       "trend": "golden",
-      "macd": "flat",
+      "macd": "bear",
       "news": null,
       "headlines": [
         {
-          "title": "Gilead Sciences (GILD) Wins Priority Review For HIV Treatment In Infants And Children",
-          "link": "https://finance.yahoo.com/healthcare/articles/gilead-sciences-gild-wins-priority-162205203.html"
+          "title": "Gilead's Cancer-Treatment Data Unlikely to Outshine Rival Carvykti, RBC Says",
+          "link": "https://finance.yahoo.com/healthcare/articles/gilead-apos-cancer-treatment-data-183533136.html"
         },
         {
-          "title": "What Should You Have Noticed Before Kymera Stock's Run?",
-          "link": "https://www.trefis.com/stock/kymr/articles/630552/what-should-you-have-noticed-before-kymera-stock-s-run/2026-12-02"
+          "title": "3 Healthcare Dividend Stocks Built Around Products Patients Need in Any Economy",
+          "link": "https://247wallst.com/investing/2026/12/03/3-healthcare-dividend-stocks-built-around-products-patients-need-in-any-economy/"
         }
       ]
     },
     {
       "t": "CAT",
       "s": "Industrials",
-      "price": 595.39,
-      "day": 0.91,
-      "rsi": 48.1,
+      "price": 596.19,
+      "day": 1.71,
+      "rsi": 48.5,
       "trend": "death",
       "macd": "bull",
       "news": null,
       "headlines": [
         {
-          "title": "Is Caterpillar Stock Paying You Enough For The Swings?",
-          "link": "https://www.trefis.com/stock/cat/articles/630418/is-caterpillar-stock-paying-you-enough-for-the-swings/2026-12-02"
+          "title": "GE Vernova Rises 4% as CEO Lifts Q4 Orders Outlook, Sees $250 Billion Backlog in 2027",
+          "link": "https://www.tikr.com/blog/ge-vernova-rises-4-as-ceo-lifts-q4-orders-outlook-sees-250-billion-backlog-in-2027?ref=yahoofinance&tlnk=yf-261203-j5ccjj88"
         },
         {
-          "title": "Texas Is a Capitalist Paradise. What Happens Now?",
-          "link": "https://www.barrons.com/articles/texas-energy-taxes-democrats-musk-4e3a0e4c?siteid=yhoof2&yptr=yahoo"
+          "title": "Tariff Refunds 'Flatter' U.S. Earnings Growth. But Just How Much?",
+          "link": "https://www.investors.com/news/tariff-refunds-flatter-u-s-earnings-growth-target-rtx-lowes/?src=A00220&yptr=yahoo"
         }
       ]
     },
     {
       "t": "GE",
       "s": "Industrials",
-      "price": 338.24,
-      "day": 0.36,
-      "rsi": 60.1,
+      "price": 339.46,
+      "day": 0.38,
+      "rsi": 60.7,
       "trend": "above_both",
       "macd": "bull",
       "news": null,
       "headlines": [
         {
-          "title": "Tariffs Could Reshape Embraer Stock And The Aircraft Names Investors Follow",
-          "link": "https://finance.yahoo.com/economy/policy/articles/tariffs-could-reshape-embraer-stock-161704261.html"
+          "title": "China\u2019s New Space Weapon Just Put These 5 U.S. Defense Stocks in the Crosshairs for Massive Growth",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/china-space-weapon-just-put-203548545.html"
         },
         {
-          "title": "Can Howmet Sustain Growth as Commercial Aerospace Demand Surges?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/howmet-sustain-growth-commercial-aerospace-150400016.html"
+          "title": "GE Vernova Rises 4% as CEO Lifts Q4 Orders Outlook, Sees $250 Billion Backlog in 2027",
+          "link": "https://www.tikr.com/blog/ge-vernova-rises-4-as-ceo-lifts-q4-orders-outlook-sees-250-billion-backlog-in-2027?ref=yahoofinance&tlnk=yf-261203-j5ccjj88"
         }
       ]
     },
     {
       "t": "BA",
       "s": "Industrials",
-      "price": 174.25,
-      "day": 0.39,
-      "rsi": 53.3,
+      "price": 173.53,
+      "day": 0.36,
+      "rsi": 52.4,
       "trend": "death",
       "macd": "bull",
       "news": null,
       "headlines": [
         {
-          "title": "Can Howmet Sustain Growth as Commercial Aerospace Demand Surges?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/howmet-sustain-growth-commercial-aerospace-150400016.html"
+          "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
+          "link": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html"
         },
         {
-          "title": "This Stock Combines Two Powerful Trends: AI and Aerospace",
-          "link": "https://www.barrons.com/articles/ftai-aviation-stock-citi-buy-ai-data-center-power-2250f85f?siteid=yhoof2&yptr=yahoo"
+          "title": "China\u2019s New Space Weapon Just Put These 5 U.S. Defense Stocks in the Crosshairs for Massive Growth",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/china-space-weapon-just-put-203548545.html"
         }
       ]
     },
     {
       "t": "HON",
       "s": "Industrials",
-      "price": 233.66,
-      "day": -0.09,
-      "rsi": 63.4,
+      "price": 237.32,
+      "day": 0.44,
+      "rsi": 66.4,
       "trend": "above_both",
       "macd": "bull",
       "news": null,
       "headlines": [
         {
-          "title": "Is Honeywell Stock Worth More Than Its Competitors?",
-          "link": "https://www.trefis.com/stock/hon/articles/630478/is-honeywell-stock-worth-more-than-its-competitors/2026-12-02"
+          "title": "Is IonQ Stock Worth More Than Its Rivals?",
+          "link": "https://www.trefis.com/stock/ionq/articles/630892/is-ionq-stock-worth-more-than-its-rivals/2026-12-03"
         },
         {
-          "title": "Is GE Aerospace Stock Priced Right Versus Its Rivals?",
-          "link": "https://www.trefis.com/stock/ge/articles/630139/is-ge-aerospace-stock-priced-right-versus-its-rivals/2026-12-01"
+          "title": "3 Dividend Growth Stocks That Could Save Roth IRA Investors Over $16,000 in Taxes Over 20 Years",
+          "link": "https://247wallst.com/investing/2026/12/03/3-dividend-growth-stocks-that-could-save-roth-ira-investors-over-16000-in-taxes-over-20-years/"
         }
       ]
     },
     {
       "t": "UPS",
       "s": "Industrials",
-      "price": 117.23,
-      "day": 1.67,
-      "rsi": 69.8,
+      "price": 119.1,
+      "day": 1.14,
+      "rsi": 72.2,
       "trend": "golden",
       "macd": "bull",
       "news": null,
       "headlines": [
         {
-          "title": "UPS CEO says healthcare, tech products power growth in shift from Amazon",
-          "link": "https://finance.yahoo.com/healthcare/articles/ups-ceo-says-healthcare-tech-152654386.html"
+          "title": "United Parcel Service (UPS) Following Earnings Revisions Is It A Bargain Or Fully Valued",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/united-parcel-ups-following-earnings-181003781.html"
         },
         {
-          "title": "What Is UPS No Longer Telling Investors?",
-          "link": "https://www.trefis.com/stock/ups/articles/630172/what-is-ups-no-longer-telling-investors/2026-12-01"
+          "title": "UPS Stock Rises as Its CEO Sounds Upbeat on Holiday Shipping",
+          "link": "https://247wallst.com/investing/2026/12/03/ups-stock-rises-as-its-ceo-sounds-upbeat-on-holiday-shipping/"
         }
       ]
     },
     {
       "t": "RTX",
       "s": "Industrials",
-      "price": 202.57,
-      "day": 1.18,
-      "rsi": 60.4,
+      "price": 205.42,
+      "day": 0.81,
+      "rsi": 63.7,
       "trend": "above_both",
       "macd": "bull",
       "news": null,
       "headlines": [
         {
-          "title": "Did Contract Wins Just Shift RTX's (RTX) Investment Narrative?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/did-contract-wins-just-shift-151243532.html"
+          "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
+          "link": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html"
         },
         {
-          "title": "Is GE Aerospace Priced Right Against Its Peers?",
-          "link": "https://www.trefis.com/stock/ge/articles/630476/is-ge-aerospace-priced-right-against-its-peers/2026-12-02"
+          "title": "China\u2019s New Space Weapon Just Put These 5 U.S. Defense Stocks in the Crosshairs for Massive Growth",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/china-space-weapon-just-put-203548545.html"
         }
       ]
     },
     {
       "t": "UNP",
       "s": "Industrials",
-      "price": 303.98,
-      "day": 0.43,
-      "rsi": 58.3,
+      "price": 301.85,
+      "day": -0.56,
+      "rsi": 55.8,
       "trend": "golden",
-      "macd": "flat",
+      "macd": "bull",
       "news": null,
       "headlines": [
         {
-          "title": "Ken Fisher and 7 Other Big Funds Sold Canadian Pacific Kansas City Last Quarter, While 6 Bought. Who\u2019s Right?",
-          "link": "https://www.tikr.com/blog/ken-fisher-and-7-other-big-funds-sold-canadian-pacific-kansas-city-last-quarter-while-6-bought-whos-right?ref=yahoofinance&tlnk=yf-261202-246vvvrv"
+          "title": "11 Big Funds Bought CSX Last Quarter, While 8 Sold. Who\u2019s Right?",
+          "link": "https://www.tikr.com/blog/11-big-funds-bought-csx-last-quarter-while-8-sold-whos-right?ref=yahoofinance&tlnk=yf-261203-h3q85p2p"
         },
         {
-          "title": "Is Union Pacific Stock Outperforming the Nasdaq?",
-          "link": "https://www.barchart.com/story/news/9078129/is-union-pacific-stock-outperforming-the-nasdaq"
+          "title": "Union Pacific CEO looking to make deals to help advance rail merger with Norfolk Southern",
+          "link": "https://finance.yahoo.com/economy/policy/articles/union-pacific-ceo-looking-deals-172400671.html"
         }
       ]
     },
     {
       "t": "DE",
       "s": "Industrials",
-      "price": 647.59,
-      "day": -0.85,
-      "rsi": 48.6,
-      "trend": "mixed",
-      "macd": "flat",
+      "price": 665.78,
+      "day": 3.14,
+      "rsi": 54.2,
+      "trend": "golden",
+      "macd": "bull",
       "news": null,
       "headlines": [
         {
-          "title": "Is Cheaper Caterpillar Riskier Than Pricey Deere?",
-          "link": "https://www.trefis.com/stock/cat/articles/629666/is-cheaper-caterpillar-riskier-than-pricey-deere/2026-12-01"
+          "title": "Deere Share Price Gains 39% YTD: Buy, Sell or Hold the Stock?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/deere-share-price-gains-39-144800228.html"
         },
         {
-          "title": "Deere's PPA Segment Faces Prolonged Weakness: Is Recovery Possible?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/deeres-ppa-segment-faces-prolonged-131000845.html"
+          "title": "Is Deere & Company Stock Outperforming the S&P 500?",
+          "link": "https://www.barchart.com/story/news/9095403/is-deere-company-stock-outperforming-the-s-p-500"
         }
       ]
     },
     {
       "t": "LMT",
       "s": "Industrials",
-      "price": 606.51,
-      "day": 1.21,
-      "rsi": 58.1,
+      "price": 618.28,
+      "day": 1.92,
+      "rsi": 61.6,
       "trend": "golden",
       "macd": "bull",
       "news": null,
       "headlines": [
         {
-          "title": "Is GE Aerospace Priced Right Against Its Peers?",
-          "link": "https://www.trefis.com/stock/ge/articles/630476/is-ge-aerospace-priced-right-against-its-peers/2026-12-02"
+          "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
+          "link": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html"
         },
         {
-          "title": "Can the MH-60R Contract Strengthen Lockheed Martin's Growth?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/mh-60r-contract-strengthen-lockheed-143000556.html"
+          "title": "China\u2019s New Space Weapon Just Put These 5 U.S. Defense Stocks in the Crosshairs for Massive Growth",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/china-space-weapon-just-put-203548545.html"
         }
       ]
     },
     {
       "t": "GD",
       "s": "Industrials",
-      "price": 372.48,
-      "day": 1.15,
-      "rsi": 63.5,
+      "price": 374.15,
+      "day": 0.72,
+      "rsi": 64.7,
       "trend": "above_both",
       "macd": "bull",
       "news": null,
       "headlines": [
         {
-          "title": "Can LHX's $462M Netherlands Order Boost Its European Defense Business?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/lhxs-462m-netherlands-order-boost-143500274.html"
+          "title": "3 Defense Stocks That Pay Reliable Dividends",
+          "link": "https://247wallst.com/investing/2026/12/03/3-defense-stocks-that-pay-reliable-dividends/"
         },
         {
-          "title": "Can M88A2 Vehicle Production Support BAE Systems' Growth?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/m88a2-vehicle-production-support-bae-141700825.html"
+          "title": "Can BWXT's Medical Business Sale Strengthen Its Core Nuclear Focus?",
+          "link": "https://finance.yahoo.com/healthcare/articles/bwxts-medical-business-sale-strengthen-143200404.html"
         }
       ]
     },
     {
       "t": "XOM",
       "s": "Energy",
-      "price": 164.25,
-      "day": 1.32,
-      "rsi": 48.6,
+      "price": 161.36,
+      "day": -1.04,
+      "rsi": 43.4,
       "trend": "mixed",
       "macd": "flat",
       "news": null,
       "headlines": [
         {
-          "title": "Fuel Is 3% Of Spending, A Third Of Inflation",
-          "link": "https://www.trefis.com/stock/xom/articles/629932/fuel-is-3-of-spending-a-third-of-inflation/2026-12-02"
+          "title": "Bank of America Warns of 3 Rate Hikes: 4 High-Yield Energy Stocks Built to Profit Right Now",
+          "link": "https://247wallst.com/investing/2026/12/03/bank-of-america-warns-of-3-rate-hikes-4-high-yield-energy-stocks-built-to-profit-right-now/"
         },
         {
-          "title": "Is ExxonMobil's Next Big Thing Already Here?",
-          "link": "https://www.trefis.com/stock/xom/articles/630523/is-exxonmobil-s-next-big-thing-already-here/2026-12-02"
+          "title": "Why Oil Stocks Will Be the Anti-Tech Trade in 2027",
+          "link": "https://www.barrons.com/articles/exxon-chevron-oil-stocks-anti-tech-trade-093d2701?siteid=yhoof2&yptr=yahoo"
         }
       ]
     },
     {
       "t": "CVX",
       "s": "Energy",
-      "price": 217.08,
-      "day": 1.62,
-      "rsi": 55.5,
-      "trend": "golden",
+      "price": 212.34,
+      "day": -1.54,
+      "rsi": 48.5,
+      "trend": "mixed",
       "macd": "bull",
       "news": null,
       "headlines": [
         {
-          "title": "Dow Moves Toward Seventh Straight Gain",
-          "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-02-2026/card/dow-moves-toward-seventh-straight-gain-D0G8Wjqv0JxaWbcMjGiX?siteid=yhoof2&yptr=yahoo"
+          "title": "Bank of America Warns of 3 Rate Hikes: 4 High-Yield Energy Stocks Built to Profit Right Now",
+          "link": "https://247wallst.com/investing/2026/12/03/bank-of-america-warns-of-3-rate-hikes-4-high-yield-energy-stocks-built-to-profit-right-now/"
         },
         {
-          "title": "$1 Million in These 4 Berkshire Dividend Stocks Could Pay $20,650 a Year Tax-Free in a Roth IRA",
-          "link": "https://247wallst.com/investing/2026/12/02/1-million-in-these-4-berkshire-dividend-stocks-could-pay-20650-a-year-tax-free-in-a-roth-ira/"
+          "title": "Sintana Energy eyes 2027 exploration catalysts across Namibia, Uruguay and Angola",
+          "link": "https://finance.yahoo.com/video/sintana-energy-eyes-2027-exploration-193547482.html"
         }
       ]
     },
     {
       "t": "COP",
       "s": "Energy",
-      "price": 141.88,
-      "day": 1.34,
-      "rsi": 57.2,
+      "price": 137.51,
+      "day": -2.25,
+      "rsi": 49.1,
       "trend": "golden",
       "macd": "bull",
       "news": null,
       "headlines": [
         {
-          "title": "Shell Boosts Gulf Oil Recovery With Vito Waterflood Project",
-          "link": "https://finance.yahoo.com/energy/articles/shell-boosts-gulf-oil-recovery-134600639.html"
+          "title": "Trump Is \u201cNot Looking for an Agreement\u201d With Iran. Oil Jumped 11% in a Week, and Exxon Wins",
+          "link": "https://www.tikr.com/blog/trump-is-not-looking-for-an-agreement-with-iran-oil-jumped-11-in-a-week-and-exxon-wins?ref=yahoofinance&tlnk=yf-261203-m4286m98"
         },
         {
-          "title": "Saipem-Subsea7 Merger Gains Momentum With Australian Approval",
-          "link": "https://finance.yahoo.com/energy/articles/saipem-subsea7-merger-gains-momentum-134400337.html"
+          "title": "4 Stocks Trading Near 52-Week High With More Upside Potential",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/4-stocks-trading-near-52-162600885.html"
         }
       ]
     },
     {
       "t": "SLB",
       "s": "Energy",
-      "price": 49.33,
-      "day": -0.49,
-      "rsi": 48.6,
+      "price": 49.15,
+      "day": -1.52,
+      "rsi": 49.0,
       "trend": "death",
       "macd": "bull",
       "news": null,
       "headlines": [
         {
-          "title": "5 Energy Stocks Jim Cramer Likes",
-          "link": "https://finance.yahoo.com/energy/articles/5-energy-stocks-jim-cramer-123739676.html"
+          "title": "Trump Is \u201cNot Looking for an Agreement\u201d With Iran. Oil Jumped 11% in a Week, and Exxon Wins",
+          "link": "https://www.tikr.com/blog/trump-is-not-looking-for-an-agreement-with-iran-oil-jumped-11-in-a-week-and-exxon-wins?ref=yahoofinance&tlnk=yf-261203-m4286m98"
         },
         {
-          "title": "Flowco (FLOC) Stock Is Up 6.3% Today as Energy Stocks and Market Rally",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/flowco-floc-stock-6-3-171515711.html"
+          "title": "Brokers Suggest Investing in SLB (SLB): Read This Before Placing a Bet",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/brokers-suggest-investing-slb-slb-133004855.html"
         }
       ]
     },
     {
       "t": "EOG",
       "s": "Energy",
-      "price": 155.45,
-      "day": 1.83,
-      "rsi": 56.8,
-      "trend": "golden",
-      "macd": "bull",
+      "price": 149.75,
+      "day": -2.39,
+      "rsi": 47.0,
+      "trend": "mixed",
+      "macd": "flat",
       "news": null,
       "headlines": [
         {
-          "title": "Here is Why Growth Investors Should Buy EOG Resources (EOG) Now",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/why-growth-investors-buy-eog-164502706.html"
+          "title": "Will Sustained Oil Price Strength Boost EOG's Profitability?",
+          "link": "https://finance.yahoo.com/energy/articles/sustained-oil-price-strength-boost-143600119.html"
         },
         {
-          "title": "Where Is ExxonMobil's Next Growth Coming From?",
-          "link": "https://www.trefis.com/stock/xom/articles/629710/where-is-exxonmobil-s-next-growth-coming-from/2026-11-30"
+          "title": "Here is Why Growth Investors Should Buy EOG Resources (EOG) Now",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-growth-investors-buy-eog-164502706.html"
         }
       ]
     },
     {
       "t": "LIN",
       "s": "Materials",
-      "price": 522.79,
-      "day": -0.18,
-      "rsi": 55.5,
+      "price": 528.14,
+      "day": 0.95,
+      "rsi": 59.1,
       "trend": "golden",
       "macd": "flat",
       "news": null,
       "headlines": [
         {
-          "title": "A Financials Fund and 2 More Ways to Play a Strong-Enough Economy",
-          "link": "https://www.barrons.com/articles/etfs-stocks-market-investing-cyclicals-1d3a0958?siteid=yhoof2&yptr=yahoo"
+          "title": "Philip Morris Stock And IBM Share Price In Focus As The Dollar Squeezes Exporters",
+          "link": "https://finance.yahoo.com/markets/currencies/articles/philip-morris-stock-ibm-share-021410660.html"
         },
         {
-          "title": "Which ETFs Best Capture Congo\u2019s Cobalt Export Halt?",
-          "link": "https://finance.yahoo.com/markets/commodities/articles/etfs-best-capture-congo-cobalt-130944402.html"
+          "title": "A Financials Fund and 2 More Ways to Play a Strong-Enough Economy",
+          "link": "https://www.barrons.com/articles/etfs-stocks-market-investing-cyclicals-1d3a0958?siteid=yhoof2&yptr=yahoo"
         }
       ]
     },
     {
       "t": "SHW",
       "s": "Materials",
-      "price": 359.39,
-      "day": 1.0,
-      "rsi": 58.3,
+      "price": 360.52,
+      "day": 0.58,
+      "rsi": 59.1,
       "trend": "golden",
       "macd": "bull",
       "news": null,
       "headlines": [
         {
-          "title": "IFF Vs Sherwin-Williams: Which Stock Is The Better Buy?",
-          "link": "https://www.trefis.com/stock/iff/articles/630457/iff-vs-sherwin-williams-which-stock-is-the-better-buy/2026-12-02"
+          "title": "3 Dividend Growth Stocks That Could Save Roth IRA Investors Over $16,000 in Taxes Over 20 Years",
+          "link": "https://247wallst.com/investing/2026/12/03/3-dividend-growth-stocks-that-could-save-roth-ira-investors-over-16000-in-taxes-over-20-years/"
         },
         {
-          "title": "SHW's Shares Rise 20% in 6 Months: What's Driving the Upside?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/shws-shares-rise-20-6-123700168.html"
+          "title": "Should IFF Stock Holders Look At Sherwin-Williams Instead?",
+          "link": "https://www.trefis.com/stock/iff/articles/630869/should-iff-stock-holders-look-at-sherwin-williams-instead/2026-12-03"
         }
       ]
     },
     {
       "t": "FCX",
       "s": "Materials",
-      "price": 52.98,
-      "day": 1.07,
-      "rsi": 42.4,
+      "price": 53.83,
+      "day": 1.38,
+      "rsi": 44.4,
       "trend": "death",
       "macd": "bull",
       "news": null,
       "headlines": [
         {
-          "title": "Freeport-McMoRan Inc. (FCX) is Attracting Investor Attention: Here is What You Should Know",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/freeport-mcmoran-inc-fcx-attracting-130004569.html"
+          "title": "FCX's Shares Tumble 27% in 3 Months: Buy, Sell or Hold the Stock?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/fcxs-shares-tumble-27-3-135900980.html"
         },
         {
-          "title": "3 Stocks for Higher Inflation Including Freeport McMoRan Stock",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/3-stocks-higher-inflation-including-111237048.html"
+          "title": "Freeport-McMoRan Inc. (FCX) is Attracting Investor Attention: Here is What You Should Know",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/freeport-mcmoran-inc-fcx-attracting-130004569.html"
         }
       ]
     },
     {
       "t": "NEM",
       "s": "Materials",
-      "price": 107.76,
-      "day": 1.6,
-      "rsi": 48.7,
-      "trend": "below_both",
+      "price": 110.86,
+      "day": 2.4,
+      "rsi": 52.5,
+      "trend": "mixed",
       "macd": "bull",
       "news": null,
       "headlines": [
@@ -1759,200 +1768,200 @@
     {
       "t": "APD",
       "s": "Materials",
-      "price": 318.73,
-      "day": 1.26,
-      "rsi": 59.6,
+      "price": 323.55,
+      "day": 0.8,
+      "rsi": 63.2,
       "trend": "golden",
       "macd": "bull",
       "news": null,
       "headlines": [
         {
-          "title": "A Financials Fund and 2 More Ways to Play a Strong-Enough Economy",
-          "link": "https://www.barrons.com/articles/etfs-stocks-market-investing-cyclicals-1d3a0958?siteid=yhoof2&yptr=yahoo"
+          "title": "Air Products and Chemicals or Chevron: The One Dividend Stock I\u2019d Hold for the Next 20 Years",
+          "link": "https://www.tikr.com/blog/air-products-and-chemicals-or-chevron-the-one-dividend-stock-id-hold-for-the-next-20-years?ref=yahoofinancedividend&tlnk=yf-261203-57q3c6jg"
         },
         {
-          "title": "Here's Why You Should Retain Air Products Stock in Your Portfolio",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/heres-why-retain-air-products-110200192.html"
+          "title": "A Financials Fund and 2 More Ways to Play a Strong-Enough Economy",
+          "link": "https://www.barrons.com/articles/etfs-stocks-market-investing-cyclicals-1d3a0958?siteid=yhoof2&yptr=yahoo"
         }
       ]
     },
     {
       "t": "NEE",
       "s": "Utilities",
-      "price": 87.49,
-      "day": 2.05,
+      "price": 87.47,
+      "day": 0.0,
       "rsi": 68.6,
       "trend": "above_both",
-      "macd": "flat",
+      "macd": "bull",
       "news": null,
       "headlines": [
         {
-          "title": "Can Vistra's Enphase Deal Strengthen Its Texas Home Battery Business?",
-          "link": "https://finance.yahoo.com/energy/articles/vistras-enphase-deal-strengthen-texas-140200577.html"
+          "title": "Ken Fisher and 4 Other Big Funds Sold Entergy Last Quarter, While 6 Bought. Who\u2019s Right?",
+          "link": "https://www.tikr.com/blog/ken-fisher-and-4-other-big-funds-sold-entergy-last-quarter-while-6-bought-whos-right?ref=yahoofinance&tlnk=yf-261203-5f8fj5g8"
         },
         {
-          "title": "Beyond Nvidia: 2 AI Stocks the Market Is Overlooking",
-          "link": "https://www.fool.com/investing/2026/12/01/beyond-nvidia-2-ai-stocks-the-market-is-overlooking/"
+          "title": "AEP stands out as the top defensive utility in a choppy market",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/aep-stands-top-defensive-utility-143954533.html"
         }
       ]
     },
     {
       "t": "DUK",
       "s": "Utilities",
-      "price": 131.64,
-      "day": 0.92,
-      "rsi": 64.8,
+      "price": 131.36,
+      "day": 0.04,
+      "rsi": 64.1,
       "trend": "above_both",
       "macd": "bear",
       "news": null,
       "headlines": [
         {
-          "title": "Can Vistra's Enphase Deal Strengthen Its Texas Home Battery Business?",
-          "link": "https://finance.yahoo.com/energy/articles/vistras-enphase-deal-strengthen-texas-140200577.html"
+          "title": "AEP stands out as the top defensive utility in a choppy market",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/aep-stands-top-defensive-utility-143954533.html"
         },
         {
-          "title": "Spire Just Raised Its Dividend for the 24th Straight Year. These 4 Utilities Stand Out for 2027",
-          "link": "https://247wallst.com/investing/2026/12/02/spire-just-raised-its-dividend-for-the-24th-straight-year-these-4-utilities-stand-out-for-2027/"
+          "title": "Is Duke Energy Stock Outperforming the Dow?",
+          "link": "https://www.barchart.com/story/news/9119832/is-duke-energy-stock-outperforming-the-dow"
         }
       ]
     },
     {
       "t": "SO",
       "s": "Utilities",
-      "price": 95.94,
-      "day": 1.98,
-      "rsi": 64.3,
+      "price": 96.12,
+      "day": 0.24,
+      "rsi": 64.9,
       "trend": "above_both",
       "macd": "flat",
       "news": null,
       "headlines": [
         {
-          "title": "Can Southern Copper Stock Hit $220?",
-          "link": "https://www.trefis.com/stock/scco/articles/630442/can-southern-copper-stock-hit-220/2026-12-02"
+          "title": "Ken Fisher and 4 Other Big Funds Sold Entergy Last Quarter, While 6 Bought. Who\u2019s Right?",
+          "link": "https://www.tikr.com/blog/ken-fisher-and-4-other-big-funds-sold-entergy-last-quarter-while-6-bought-whos-right?ref=yahoofinance&tlnk=yf-261203-5f8fj5g8"
         },
         {
-          "title": "Spire Just Raised Its Dividend for the 24th Straight Year. These 4 Utilities Stand Out for 2027",
-          "link": "https://247wallst.com/investing/2026/12/02/spire-just-raised-its-dividend-for-the-24th-straight-year-these-4-utilities-stand-out-for-2027/"
+          "title": "3 Utility Dividend Stocks to Hold Through Market Volatility",
+          "link": "https://www.fool.com/investing/2026/12/02/3-utility-dividend-stocks-to-hold-through-market-volatility/"
         }
       ]
     },
     {
       "t": "D",
       "s": "Utilities",
-      "price": 70.01,
-      "day": 1.95,
-      "rsi": 68.9,
+      "price": 69.84,
+      "day": -0.14,
+      "rsi": 67.7,
       "trend": "golden",
-      "macd": "flat",
+      "macd": "bull",
       "news": null,
       "headlines": [
         {
-          "title": "NextEra Energy (NEE) Is Back In Focus On Nuclear Restart And Valuation Debate",
-          "link": "https://finance.yahoo.com/energy/articles/nextera-energy-nee-back-focus-090810769.html"
+          "title": "A $400,000 Portfolio in Simon Property, Dominion and American Tower Pays $15,681 a Year in Dividends. Here\u2019s What Happens if One Cuts",
+          "link": "https://www.tikr.com/blog/a-400000-portfolio-in-simon-property-dominion-and-american-tower-pays-15645-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261203-m6rwv7q9"
         },
         {
-          "title": "3 High-Yield Dividend Stocks You Can Still Buy to Get Paid Before Christmas",
-          "link": "https://247wallst.com/investing/2026/11/30/3-high-yield-dividend-stocks-you-can-still-buy-to-get-paid-before-christmas/"
+          "title": "Dominion Energy (D): Key Infrastructure Catalysts Offset Temporary Sector Pullback",
+          "link": "https://finance.yahoo.com/energy/articles/dominion-energy-d-key-infrastructure-164209831.html"
         }
       ]
     },
     {
       "t": "PLD",
       "s": "Real Estate",
-      "price": 128.22,
-      "day": 0.09,
-      "rsi": 52.3,
+      "price": 127.94,
+      "day": -0.04,
+      "rsi": 51.4,
       "trend": "death",
       "macd": "bull",
       "news": null,
       "headlines": [
         {
-          "title": "SEGRO (LSE:SGRO) Is Set For A \u00a314.3 Billion Takeover",
-          "link": "https://finance.yahoo.com/real-estate/articles/segro-lse-sgro-set-14-090648096.html"
+          "title": "Got $4,200? This Dividend Stock Could Pay for Your Amazon Prime Membership Each Year.",
+          "link": "https://www.fool.com/investing/2026/12/03/got-usd4-200-this-dividend-stock-could-pay-for-your-amazon-prime-membership-each-year/"
         },
         {
-          "title": "EastGroup Properties stock falls after naming new CEO",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/eastgroup-properties-stock-falls-naming-224203363.html"
+          "title": "EastGroup Properties Names New CEO",
+          "link": "https://www.bisnow.com/news/national/industrial/eastgroup-properties-names-new-ceo"
         }
       ]
     },
     {
       "t": "AMT",
       "s": "Real Estate",
-      "price": 182.65,
-      "day": 0.26,
-      "rsi": 47.3,
+      "price": 181.83,
+      "day": -0.58,
+      "rsi": 46.1,
       "trend": "golden",
       "macd": "bear",
       "news": null,
       "headlines": [
         {
-          "title": "Ken Fisher and 6 Other Big Funds Sold American Tower Last Quarter, While 8 Bought. Who\u2019s Right?",
-          "link": "https://www.tikr.com/blog/ken-fisher-and-6-other-big-funds-sold-american-tower-last-quarter-while-8-bought-whos-right?ref=yahoofinance&tlnk=yf-261201-9736j48f"
+          "title": "A $400,000 Portfolio in Simon Property, Dominion and American Tower Pays $15,681 a Year in Dividends. Here\u2019s What Happens if One Cuts",
+          "link": "https://www.tikr.com/blog/a-400000-portfolio-in-simon-property-dominion-and-american-tower-pays-15645-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261203-m6rwv7q9"
         },
         {
-          "title": "A $2.6 Billion Fund Bought These 3 Dividend Stocks Last Quarter",
-          "link": "https://www.tikr.com/blog/a-2-6-billion-fund-bought-these-3-dividend-stocks-last-quarter?ref=yahoofinancedividend&tlnk=yf-261129-vm9hw6p9"
+          "title": "Ken Fisher and 6 Other Big Funds Sold American Tower Last Quarter, While 8 Bought. Who\u2019s Right?",
+          "link": "https://www.tikr.com/blog/ken-fisher-and-6-other-big-funds-sold-american-tower-last-quarter-while-8-bought-whos-right?ref=yahoofinance&tlnk=yf-261201-9736j48f"
         }
       ]
     },
     {
       "t": "EQIX",
       "s": "Real Estate",
-      "price": 1019.66,
-      "day": 0.96,
-      "rsi": 52.4,
+      "price": 1016.84,
+      "day": 0.66,
+      "rsi": 51.9,
       "trend": "mixed",
-      "macd": "bear",
+      "macd": "flat",
       "news": null,
       "headlines": [
         {
-          "title": "Equinix CEO on why AI success comes down to human connection",
-          "link": "https://finance.yahoo.com/video/equinix-ceo-why-ai-success-140000943.html"
+          "title": "Every AI Chatbot Answer Starts in These Buildings: $90,000 Across These 3 Data Center Stocks Pays More Than $2,500 a Year",
+          "link": "https://247wallst.com/investing/2026/12/03/every-ai-chatbot-answer-starts-in-these-buildings-90000-across-these-3-data-center-stocks-pays-more-than-2500-a-year/"
         },
         {
-          "title": "Why this CEO says communities are right to question data centers",
-          "link": "https://finance.yahoo.com/video/why-ceo-says-communities-data-130000952.html"
+          "title": "What if a data center wasn't ugly? Go inside the Silicon Valley data center hiding in plain sight.",
+          "link": "https://finance.yahoo.com/technology/article/what-if-a-data-center-wasnt-ugly-go-inside-the-silicon-valley-data-center-hiding-in-plain-sight-203020306.html"
         }
       ]
     },
     {
       "t": "O",
       "s": "Real Estate",
-      "price": 59.36,
-      "day": 0.99,
-      "rsi": 58.0,
+      "price": 59.6,
+      "day": 0.45,
+      "rsi": 59.5,
       "trend": "mixed",
       "macd": "flat",
       "news": null,
       "headlines": [
         {
-          "title": "Realty Income Corp. (O) Up 2.2% Since Last Earnings Report: Can It Continue?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/realty-income-corp-o-2-153015022.html"
+          "title": "A $4,000 Monthly Dividend Paycheck That Grows 6% a Year Becomes $7,160 After 10 Years. Here\u2019s How to Build It",
+          "link": "https://247wallst.com/personal-finance/2026/12/03/a-4000-monthly-dividend-paycheck-that-grows-6-a-year-becomes-7160-after-10-years-heres-how-to-build-it/"
         },
         {
-          "title": "Agree Realty Raised Its Monthly Dividend Again. 4 More Monthly Payers to Own With It",
-          "link": "https://247wallst.com/investing/2026/12/02/agree-realty-raised-its-monthly-dividend-again-4-more-monthly-payers-to-own-with-it/"
+          "title": "A $1.5 Billion Fund Bought These 3 Dividend Stocks Last Quarter",
+          "link": "https://www.tikr.com/blog/a-1-5-billion-fund-bought-these-3-dividend-stocks-last-quarter?ref=yahoofinancedividend&tlnk=yf-261203-qwj59gj6"
         }
       ]
     },
     {
       "t": "SPG",
       "s": "Real Estate",
-      "price": 233.45,
-      "day": 0.43,
-      "rsi": 63.1,
+      "price": 230.56,
+      "day": -0.05,
+      "rsi": 57.8,
       "trend": "golden",
       "macd": "bear",
       "news": null,
       "headlines": [
         {
-          "title": "A $600,000 Portfolio in Extra Space Storage, Simon Property and Dominion Pays $23,687 a Year in Dividends. Here\u2019s What Happens if One Cuts",
-          "link": "https://www.tikr.com/blog/a-600000-portfolio-in-extra-space-storage-simon-property-and-dominion-pays-24333-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261128-w4cvxg2w"
+          "title": "A $400,000 Portfolio in Simon Property, Dominion and American Tower Pays $15,681 a Year in Dividends. Here\u2019s What Happens if One Cuts",
+          "link": "https://www.tikr.com/blog/a-400000-portfolio-in-simon-property-dominion-and-american-tower-pays-15645-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261203-m6rwv7q9"
         },
         {
-          "title": "Simon Pursues Zaytinya Eviction Over $2M in Unpaid Rent",
-          "link": "https://www.credaily.com/briefs/simon-pursues-zaytinya-eviction-over-2m-in-unpaid-rent/"
+          "title": "Forget Realty Income. These 3 High-Yield REITs All Raised Their Dividends This Year",
+          "link": "https://247wallst.com/investing/2026/12/03/forget-realty-income-these-3-high-yield-reits-all-raised-their-dividends-this-year/"
         }
       ]
     }
